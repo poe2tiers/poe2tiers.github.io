@@ -24,14 +24,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Enable pnpm
-        uses: pnpm/action-setup@v4
-
       - name: Setup Node.js 24
         uses: actions/setup-node@v6
         with:
           node-version: 24
-          cache: pnpm
+
+      - name: Enable pnpm
+        run: corepack enable pnpm
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
