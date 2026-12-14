@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TierLookup from '../components/TierLookup.tsx';
+import {
+  CATEGORIES,
+  SITE_URL,
+  UI_MESSAGES,
+  localizedPath,
+  type Locale,
+} from '../i18n/ui';
+import { filterTiers, getBeamColor, rgbaToCss } from '../lib/filter-data';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_MESSAGES[locale];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: `${t.siteName} — ${t.tagline}`,
+    url: `${SITE_URL}${localizedPath(locale, '/')}`,
+    inLanguage: locale === 'tw' ? 'zh-Hant' : locale === 'jp' ? 'ja' : locale === 'kr' ? 'ko' : 'en',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `Path of Exile 2 NeverSink Filter Tiers (v${filterTiers.version})`,
+    description: t.hero.subtitle,
+    license: 'https://opensource.org/licenses/MIT',
+    url: `${SITE_URL}${localizedPath(locale, '/')}`,
+  },
+];
+
+const SHOWCASE_BASES = [
+  'Mirror of Kalandra',
+  'Divine Orb',
+  "Hinekora's Lock",
+  "Perfect Jeweller's Orb",
+  'Omen of Whittling',
+  'Breachstone',
+];
+
+const showcaseItems = SHOWCASE_BASES.map((name) =>
+  filterTiers.items.find((i) => i.baseType === name)
+).filter((i): i is NonNullable<typeof i> => Boolean(i));
+---
+
+<BaseLayout
+  locale={locale}
+  subPath="/"
+  title={`${t.siteName} — ${t.tagline}`}
+  description={t.hero.metaDesc}
+  jsonLd={jsonLd}
+>
+  {/* Compact PoE 2 Workbench Header */}
+  <section class="poe-panel mb-5 rounded-sm p-4 sm:px-6 sm:py-5">
+    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div class="space-y-1.5">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <h1 class="font-display text-xl font-bold tracking-wide text-gold-bright sm:text-2xl">
+            {t.hero.title}
+          </h1>
+          <span class="rounded-xs border border-gold-primary/40 bg-gold-primary/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-gold-bright">
+            NeverSink v{filterTiers.version} · {filterTiers.totalItems} Bases
+          </span>
+        </div>
+        <p class="max-w-3xl text-xs leading-relaxed text-text-secondary sm:text-sm">
+          {t.hero.metaDesc}
+        </p>
+      </div>
+
+      <div class="flex shrink-0 flex-wrap items-center gap-2">
+        <a
+          href={localizedPath(locale, '/patcher/')}
+          class="poe-btn-primary font-display rounded-xs px-4 py-2 text-xs font-bold uppercase tracking-wider transition"
+        >
+          {t.hero.ctaPatcher}
+        </a>
+        <a
+          href={localizedPath(locale, '/diff/')}
+          class="rounded-xs border border-[#56452c] bg-bg-primary px-3.5 py-2 text-xs font-semibold text-text-primary transition hover:border-border-accent"
+        >
+          {t.nav.diff}
+        </a>
+        <a
+          href={localizedPath(locale, '/changelog/')}
+          class="rounded-xs border border-[#56452c] bg-bg-primary px-3.5 py-2 text-xs font-semibold text-text-primary transition hover:border-border-accent"
+        >
+          {t.nav.changelog}
+        </a>
+      </div>
+    </div>
+
+    {/* S-Tier Live Drop Label Shelf */}
+    <div class="mt-4 flex flex-wrap items-center gap-2 border-t border-border-subtle/70 pt-3.5">
+      <span class="mr-1 font-mono text-[11px] uppercase tracking-wider text-text-muted">
+        S-Tier:
+      </span>
+      {
+        showcaseItems.map((item) => {
+          const st = item.defaultStyle;
+          const beam = getBeamColor(st.playEffect);
+          return (
+            <a
+              href={localizedPath(locale, `/tier/${item.category === 'other' ? 'currency' : item.category}/`)}
+              class="inline-flex items-center gap-1 rounded-xs transition hover:scale-[1.03]"
+            >
+              {beam && (
+                <span class="h-5 w-1 rounded-xs" style={`background:${beam}`} />
+              )}
+              <span
+                class="rounded-xs px-2 py-0.5 font-mono text-[11px] font-bold tracking-wide"
+                style={`color:${rgbaToCss(st.textColor)};background:${rgbaToCss(st.backgroundColor)};border:1px solid ${rgbaToCss(st.borderColor, 'rgba(255,255,255,0.2)')}`}
+              >
+                {item.baseType}
+              </span>
+            </a>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  {/* Immediate 0-Click Filter Lookup Workbench */}
+  <TierLookup client:load locale={locale} />
+
+  {/* Category Hubs Strip */}
+  <section class="mt-8 space-y-3">
+    <div class="flex items-center justify-between">
+      <h2 class="font-display text-sm font-bold uppercase tracking-widest text-gold-bright">
+        {t.lookupUI.category}
+      </h2>
+      <a
+        href={localizedPath(locale, '/lookup/')}
+        class="text-xs font-medium text-text-secondary hover:text-gold-bright"
+      >
+        {t.tools.openTool} →
+      </a>
+    </div>
+    <div class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        CATEGORIES.map((cat) => {
+          const catInfo = t.categories[cat];
+          const count = filterTiers.categoryCounts[cat] || 0;
+          return (
+            <a
+              href={localizedPath(locale, `/tier/${cat}/`)}
+              class="poe-panel rounded-sm p-3.5 transition hover:border-gold-primary/60"
+            >
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-bold text-text-primary">{catInfo.name}</h3>
+                <span class="font-mono text-xs text-gold-bright">{count}</span>
+              </div>
+              <p class="mt-1 text-xs text-text-muted">{catInfo.shortDesc}</p>
+            </a>
+          );
+        })
+      }
+    </div>
+  </section>
+</BaseLayout>

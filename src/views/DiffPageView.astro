@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StrictnessDiff from '../components/StrictnessDiff.tsx';
+import { SITE_URL, UI_MESSAGES, localizedPath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_MESSAGES[locale];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.nav.home, item: `${SITE_URL}${localizedPath(locale, '/')}` },
+    { '@type': 'ListItem', position: 2, name: t.nav.diff, item: `${SITE_URL}${localizedPath(locale, '/diff/')}` },
+  ],
+};
+---
+
+<BaseLayout
+  locale={locale}
+  subPath="/diff/"
+  title={`${t.diffUI.title} | ${t.siteName}`}
+  description={t.diffUI.subtitle}
+  jsonLd={jsonLd}
+>
+  <div class="mb-6 space-y-2">
+    <h1 class="text-2xl font-extrabold text-text-primary sm:text-3xl">{t.diffUI.title}</h1>
+    <p class="text-sm text-text-secondary">{t.diffUI.subtitle}</p>
+  </div>
+  <StrictnessDiff client:load locale={locale} />
+</BaseLayout>

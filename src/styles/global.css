@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0d0c0a;
+  --color-bg-surface: #161411;
+  --color-bg-elevated: #211d18;
+  --color-border-subtle: #3d3223;
+  --color-border-accent: #7f674a;
+  --color-text-primary: #f1e4c2;
+  --color-text-secondary: #b5aa94;
+  --color-text-muted: #7d7362;
+  --color-gold-primary: #b89149;
+  --color-gold-bright: #f1e4c2;
+  --color-crimson-dark: #5a151a;
+  --color-crimson-bright: #98262e;
+  --color-tier-s: #ef4444;
+  --color-tier-a: #f59e0b;
+  --color-tier-b: #eab308;
+  --color-tier-c: #22c55e;
+  --color-tier-d: #3b82f6;
+  --color-tier-e: #9ca3af;
+  --font-display: "Cinzel", "Noto Serif JP", "Noto Serif KR", "Noto Serif TC", Georgia, serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans JP", "Noto Sans KR", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(ellipse 85% 40% at 50% 0%, rgba(127, 103, 74, 0.14), transparent 65%),
+      radial-gradient(circle at 50% 100%, rgba(25, 23, 20, 0.95), transparent 70%);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.poe-panel {
+  background-color: var(--color-bg-surface);
+  border: 1px solid #56452c;
+  box-shadow:
+    inset 0 1px 0 rgba(241, 228, 194, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.poe-btn-primary {
+  background: linear-gradient(to bottom, #56452c, #2f2518);
+  border: 1px solid #7f674a;
+  color: #f1e4c2;
+  box-shadow: inset 0 1px 0 rgba(241, 228, 194, 0.2);
+}
+
+.poe-btn-primary:hover {
+  background: linear-gradient(to bottom, #7f674a, #3f3426);
+  border-color: #b89149;
+}
+
+.poe-btn-crimson {
+  background: linear-gradient(to bottom, #7c1f26, #4a1116);
+  border: 1px solid #98262e;
+  color: #f1e4c2;
+  box-shadow: inset 0 1px 0 rgba(241, 228, 194, 0.15);
+}
+
+.poe-btn-crimson:hover {
+  background: linear-gradient(to bottom, #98262e, #5a151a);
+}
+
+.poe-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #7f674a, transparent);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3d3223;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7f674a;
+}

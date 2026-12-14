@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TierLookup from '../components/TierLookup.tsx';
+import {
+  CATEGORIES,
+  SITE_URL,
+  UI_MESSAGES,
+  localizedPath,
+  type CategorySlug,
+  type Locale,
+} from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  category: CategorySlug;
+}
+
+const { locale, category } = Astro.props;
+const t = UI_MESSAGES[locale];
+const catInfo = t.categories[category];
+const subPath = `/tier/${category}/`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.nav.home, item: `${SITE_URL}${localizedPath(locale, '/')}` },
+      { '@type': 'ListItem', position: 2, name: catInfo.name, item: `${SITE_URL}${localizedPath(locale, subPath)}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: catInfo.faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.a,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  subPath={subPath}
+  title={`${catInfo.seoTitle} | ${t.siteName}`}
+  description={catInfo.seoDesc}
+  jsonLd={jsonLd}
+>
+  <div class="mb-6 space-y-2">
+    <div class="text-xs text-text-muted">
+      <a href={localizedPath(locale, '/')} class="hover:text-text-primary">{t.nav.home}</a>
+      <span class="mx-1.5">/</span>
+      <span class="text-gold-bright">{catInfo.name}</span>
+    </div>
+    <h1 class="text-2xl font-extrabold text-text-primary sm:text-3xl">{catInfo.seoTitle}</h1>
+    <p class="text-sm text-text-secondary">{catInfo.seoDesc}</p>
+  </div>
+
+  <TierLookup client:load locale={locale} initialCategory={category} hideCategoryFilter={true} />
+
+  {/* Sibling Categories & Patcher CTA */}
+  <section class="mt-8 flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-surface p-5 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex flex-wrap items-center gap-2">
+      {
+        CATEGORIES.map((cat) => {
+          const active = cat === category;
+          return (
+            <a
+              href={localizedPath(locale, `/tier/${cat}/`)}
+              class={`rounded-md border px-2.5 py-1 text-xs font-medium transition ${
+                active
+                  ? 'border-gold-primary/50 bg-gold-primary/15 text-gold-bright'
+                  : 'border-border-subtle bg-bg-primary text-text-secondary hover:text-text-primary'
+              }`}
+            >
+              {t.categories[cat].name}
+            </a>
+          );
+        })
+      }
+    </div>
+    <a
+      href={localizedPath(locale, '/patcher/')}
+      class="poe-btn-primary font-display shrink-0 rounded-xs px-4 py-2 text-center text-xs font-bold uppercase tracking-wider transition"
+    >
+      {t.hero.ctaPatcher} →
+    </a>
+  </section>
+
+  {
+    catInfo.faq.length > 0 && (
+      <section class="mt-10 space-y-3 rounded-xl border border-border-subtle bg-bg-surface p-5">
+        <h2 class="text-base font-bold text-text-primary">FAQ</h2>
+        <div class="space-y-3">
+          {catInfo.faq.map((f) => (
+            <div class="border-t border-border-subtle/60 pt-3 first:border-t-0 first:pt-0">
+              <h3 class="text-sm font-semibold text-gold-bright">{f.q}</h3>
+              <p class="mt-1 text-sm text-text-secondary">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

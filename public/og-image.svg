@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0c0a"/>
+      <stop offset="100%" stop-color="#211d18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="32" y="32" width="1136" height="566" rx="8" fill="none" stroke="#56452c" stroke-width="2"/>
+  <rect x="96" y="140" width="84" height="84" rx="6" fill="#211d18" stroke="#7f674a" stroke-width="2.5"/>
+  <text x="138" y="196" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="38" fill="#f1e4c2">P2</text>
+  <text x="96" y="295" font-family="Georgia, serif" font-weight="bold" font-size="56" fill="#f1e4c2">PoE 2 Tiers</text>
+  <text x="96" y="355" font-family="system-ui, sans-serif" font-size="30" fill="#b89149">NeverSink Filter Lookup &amp; 30-Second Patcher</text>
+  <text x="96" y="425" font-family="system-ui, sans-serif" font-size="24" fill="#b5aa94">EN · 日本語 · 한국어 · 繁體中文  |  7 Strictness Levels  |  Daily Auto-Sync</text>
+</svg>

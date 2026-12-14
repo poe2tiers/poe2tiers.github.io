@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TierChangelog from '../components/TierChangelog.tsx';
+import { SITE_URL, UI_MESSAGES, localizedPath, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_MESSAGES[locale];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.nav.home, item: `${SITE_URL}${localizedPath(locale, '/')}` },
+    { '@type': 'ListItem', position: 2, name: t.nav.changelog, item: `${SITE_URL}${localizedPath(locale, '/changelog/')}` },
+  ],
+};
+---
+
+<BaseLayout
+  locale={locale}
+  subPath="/changelog/"
+  title={`${t.changelogUI.title} | ${t.siteName}`}
+  description={t.changelogUI.subtitle}
+  jsonLd={jsonLd}
+>
+  <div class="mb-6 space-y-2">
+    <h1 class="text-2xl font-extrabold text-text-primary sm:text-3xl">{t.changelogUI.title}</h1>
+    <p class="text-sm text-text-secondary">{t.changelogUI.subtitle}</p>
+  </div>
+  <TierChangelog locale={locale} />
+</BaseLayout>

@@ -1,0 +1,22 @@
+---
+const adKey = import.meta.env.PUBLIC_ADSTERRA_NATIVE_KEY || '';
+const isDev = import.meta.env.DEV;
+const shouldRender = Boolean(adKey) || isDev;
+---
+
+{
+  shouldRender && (
+    <aside
+      aria-label="Sponsored Content"
+      class="mx-auto my-8 min-h-[110px] w-full max-w-5xl rounded-xl border border-border-subtle bg-bg-surface/50 p-4 text-center text-xs text-text-muted"
+    >
+      {adKey ? (
+        <div id={`container-${adKey}`} />
+      ) : (
+        <div class="flex h-[78px] items-center justify-center">
+          <span>Adsterra Native Ad Slot — Dev Preview (Zero-CLS)</span>
+        </div>
+      )}
+    </aside>
+  )
+}

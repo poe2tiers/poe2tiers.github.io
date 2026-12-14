@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { UI_MESSAGES, localizedPath } from '../i18n/ui';
+
+const t = UI_MESSAGES.en;
+---
+
+<BaseLayout
+  locale="en"
+  subPath="/404/"
+  title={`${t.notFound.title} | ${t.siteName}`}
+  description={t.notFound.desc}
+  noindex={true}
+>
+  <div class="mx-auto my-16 max-w-lg rounded-2xl border border-border-subtle bg-bg-surface p-8 text-center">
+    <h1 class="text-2xl font-extrabold text-gold-bright">{t.notFound.title}</h1>
+    <p class="mt-3 text-sm text-text-secondary">{t.notFound.desc}</p>
+    <div class="mt-6 flex justify-center gap-3">
+      <a
+        href={localizedPath('en', '/')}
+        class="rounded-lg bg-gold-primary px-5 py-2.5 text-sm font-semibold text-bg-primary transition hover:bg-gold-bright"
+      >
+        {t.notFound.backHome}
+      </a>
+      <a
+        href={localizedPath('en', '/lookup/')}
+        class="rounded-lg border border-border-subtle bg-bg-elevated px-5 py-2.5 text-sm font-semibold text-text-primary transition hover:border-gold-primary/50"
+      >
+        {t.nav.lookup}
+      </a>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,11 @@
+---
+import PatcherPageView from '../../views/PatcherPageView.astro';
+import type { Locale } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'jp' } }, { params: { lang: 'kr' } }, { params: { lang: 'tw' } }];
+}
+
+const { lang } = Astro.params as { lang: Locale };
+---
+<PatcherPageView locale={lang} />

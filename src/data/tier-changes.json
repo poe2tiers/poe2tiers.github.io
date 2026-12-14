@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0a",
+  "comparedFromVersion": "1.0.0a",
+  "syncedAt": "2026-12-14T09:21:14.140Z",
+  "upgrades": [],
+  "downgrades": [],
+  "newlyAdded": [],
+  "releaseNotes": [
+    {
+      "version": "1.0.0",
+      "title": "Official Release Filters",
+      "notes": [
+        "Adjusted tiering for the new economy. A LOT of things changed, expect a lot of updates!",
+        "Added swords, traps, daggers and a ton of changes related to the new shields",
+        "Added a Xeno-Tierlist for new league items - items from there will be eventually moved into other tierlists, once we know how to handle them",
+        "Integrated all of the new items into different tierlists all across the filter",
+        "Adjusted the tiering of magic tiered items (more of them shown)",
+        "Added all the new items",
+        "All support gems are highlighted stronger in the endgame. All endgame support gems are shown now below Uber-Plus-Strict.",
+        "All spirit gems are highlighted more. The spirit gem progression still exists for customizing. All spirit gems are shown now below Uber-Plus-Strict.",
+        "Minor finetuning to spirit and support gems",
+        "Dedicated hide rules on filterblade now hide up to tier 4 instead 3 by default",
+        "Simplified Djinn Barya rules and ultimatum rules (only 1 itemlevel per rule at most)"
+      ]
+    },
+    {
+      "version": "0.10.4a",
+      "title": "Clean up and preparations",
+      "notes": [
+        "Minor style improvements",
+        "Established better systems to prevent tierlist duplications",
+        "Architecture changes (most of these should not be noticeable to the user yet)"
+      ]
+    },
+    {
+      "version": "0.10.4",
+      "title": "Event Support",
+      "notes": [
+        "Added PoE2 event support",
+        "Added new PoE2 soul cores",
+        "Added the bloom",
+        "Added the new expedition tablet",
+        "The economy is based on the stable PoE2 filter, but will adjust once economy data is available (on FilterBlade, the follow-filters follow the main PoE2 league)",
+        "Several improvements to the tiering algorithm",
+        "Finally added proper PoE2 datamining, so that all of the FilterBlade descriptions, implicits are now correct (some minor improvements still needed, like for the new breach bases)"
+      ]
+    },
+    {
+      "version": "0.10.3",
+      "title": "New Currencies, Eco Craft improvements",
+      "notes": [
+        "Added the new Liquid Verisium and the new Sacrifice Orbs. Eco-Tiering will be added/enabled once available",
+        "Added a economy-based automated crafting base tiering for level 81 bases. Previously there was tiering for 79 and 82 and it was super well received, but it created its own little gap/niche.",
+        "Removed the now stale artefact tier"
+      ]
+    }
+  ]
+}

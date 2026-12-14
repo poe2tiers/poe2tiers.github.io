@@ -1,0 +1,30 @@
+{
+  "name": "poe2tiers",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://poe2tiers.github.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/poe2tiers/poe2tiers.github.io.git"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "sync": "node scripts/sync-neversink.mjs",
+    "sync:dry": "node scripts/sync-neversink.mjs --dry-run"
+  },
+  "dependencies": {
+    "@astrojs/preact": "latest",
+    "@tailwindcss/vite": "latest",
+    "astro": "latest",
+    "preact": "latest",
+    "tailwindcss": "latest"
+  },
+  "devDependencies": {
+    "@astrojs/check": "latest",
+    "typescript": "^6.0.3"
+  }
+}

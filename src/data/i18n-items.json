@@ -1,0 +1,2438 @@
+{
+  "Albino Rhoa Feather": {
+    "en": "Albino Rhoa Feather",
+    "jp": "アルビノロアの羽",
+    "kr": "알비노 로아 깃털",
+    "tw": "白化羽毛",
+    "category": "currency"
+  },
+  "Atziri's Soul Core of Devotion": {
+    "en": "Atziri's Soul Core of Devotion",
+    "jp": "Devotionのソウルコア",
+    "kr": "Devotion의 영혼 핵",
+    "tw": "Devotion靈魂核心",
+    "category": "runes"
+  },
+  "Atziri's Soul Core of Vitality": {
+    "en": "Atziri's Soul Core of Vitality",
+    "jp": "Vitalityのソウルコア",
+    "kr": "Vitality의 영혼 핵",
+    "tw": "Vitality靈魂核心",
+    "category": "runes"
+  },
+  "Breach Splinter": {
+    "en": "Breach Splinter",
+    "jp": "ブリーチの欠片",
+    "kr": "균열 파편",
+    "tw": "裂痕裂片",
+    "category": "essences"
+  },
+  "Concentrated Liquid Isolation": {
+    "en": "Concentrated Liquid Isolation",
+    "jp": "濃縮された孤立",
+    "kr": "농축된 고립",
+    "tw": "濃縮孤立",
+    "category": "essences"
+  },
+  "Divine Orb": {
+    "en": "Divine Orb",
+    "jp": "神聖のオーブ",
+    "kr": "신성한 오브",
+    "tw": "神聖石",
+    "category": "currency"
+  },
+  "Hinekora's Lock": {
+    "en": "Hinekora's Lock",
+    "jp": "ヒネコラのロック",
+    "kr": "히네코라의 자물쇠",
+    "tw": "希涅科拉的鎖",
+    "category": "currency"
+  },
+  "Jiquani's Soul Core of Severing": {
+    "en": "Jiquani's Soul Core of Severing",
+    "jp": "Severingのソウルコア",
+    "kr": "Severing의 영혼 핵",
+    "tw": "Severing靈魂核心",
+    "category": "runes"
+  },
+  "Mirror of Kalandra": {
+    "en": "Mirror of Kalandra",
+    "jp": "カランドラの鏡",
+    "kr": "칼란드라의 거울",
+    "tw": "卡蘭德的魔鏡",
+    "category": "currency"
+  },
+  "Omen of Chance": {
+    "en": "Omen of Chance",
+    "jp": "好機のお告げ",
+    "kr": "기회의 징조",
+    "tw": "機緣之預兆",
+    "category": "omens"
+  },
+  "Omen of Dextral Annulment": {
+    "en": "Omen of Dextral Annulment",
+    "jp": "右方消滅のお告げ",
+    "kr": "우측 소멸의 징조",
+    "tw": "右旋無效之預兆",
+    "category": "omens"
+  },
+  "Omen of Dextral Erasure": {
+    "en": "Omen of Dextral Erasure",
+    "jp": "右方抹消のお告げ",
+    "kr": "우측 말소의 징조",
+    "tw": "右旋抹除之預兆",
+    "category": "omens"
+  },
+  "Omen of Light": {
+    "en": "Omen of Light",
+    "jp": "光のお告げ",
+    "kr": "빛의 징조",
+    "tw": "光明之預兆",
+    "category": "omens"
+  },
+  "Omen of Sinistral Annulment": {
+    "en": "Omen of Sinistral Annulment",
+    "jp": "左方消滅のお告げ",
+    "kr": "좌측 소멸의 징조",
+    "tw": "左旋無效之預兆",
+    "category": "omens"
+  },
+  "Omen of Sinistral Erasure": {
+    "en": "Omen of Sinistral Erasure",
+    "jp": "左方抹消のお告げ",
+    "kr": "좌측 말소의 징조",
+    "tw": "左旋抹除之預兆",
+    "category": "omens"
+  },
+  "Omen of Whittling": {
+    "en": "Omen of Whittling",
+    "jp": "削りのお告げ",
+    "kr": "깎기의 징조",
+    "tw": "削切之預兆",
+    "category": "omens"
+  },
+  "Opiloti's Soul Core of Assault": {
+    "en": "Opiloti's Soul Core of Assault",
+    "jp": "Assaultのソウルコア",
+    "kr": "Assault의 영혼 핵",
+    "tw": "Assault靈魂核心",
+    "category": "runes"
+  },
+  "Perfect Adept Rune": {
+    "en": "Perfect Adept Rune",
+    "jp": "完璧な熟練のルーン",
+    "kr": "완벽한 숙련의 룬",
+    "tw": "完美精通符文",
+    "category": "runes"
+  },
+  "Perfect Chaos Orb": {
+    "en": "Perfect Chaos Orb",
+    "jp": "完璧な混沌のオーブ",
+    "kr": "완벽한 카오스 오브",
+    "tw": "完美混沌石",
+    "category": "currency"
+  },
+  "Perfect Exalted Orb": {
+    "en": "Perfect Exalted Orb",
+    "jp": "完璧な高貴なオーブ",
+    "kr": "완벽한 엑잘티드 오브",
+    "tw": "完美崇高石",
+    "category": "currency"
+  },
+  "Perfect Jeweller's Orb": {
+    "en": "Perfect Jeweller's Orb",
+    "jp": "完璧な宝飾職人のオーブ",
+    "kr": "완벽한 쥬얼러 오브",
+    "tw": "完美工匠珠寶石",
+    "category": "currency"
+  },
+  "Perfect Mind Rune": {
+    "en": "Perfect Mind Rune",
+    "jp": "完璧な精神のルーン",
+    "kr": "완벽한 정신의 룬",
+    "tw": "完美心靈符文",
+    "category": "runes"
+  },
+  "Perfect Rebirth Rune": {
+    "en": "Perfect Rebirth Rune",
+    "jp": "完璧な再生のルーン",
+    "kr": "완벽한 부활의 룬",
+    "tw": "完美重生符文",
+    "category": "runes"
+  },
+  "Perfect Stone Rune": {
+    "en": "Perfect Stone Rune",
+    "jp": "完璧な石のルーン",
+    "kr": "완벽한 돌의 룬",
+    "tw": "完美堅石符文",
+    "category": "runes"
+  },
+  "Refined Reaver Catalyst": {
+    "en": "Refined Reaver Catalyst",
+    "jp": "精製されたリーヴァーのカタリスト",
+    "kr": "정제된 약탈자의 기폭제",
+    "tw": "精煉掠奪者催化劑",
+    "category": "essences"
+  },
+  "Refined Sibilant Catalyst": {
+    "en": "Refined Sibilant Catalyst",
+    "jp": "精製されたシビラントのカタリスト",
+    "kr": "정제된 치찰음의 기폭제",
+    "tw": "精煉嘶鳴催化劑",
+    "category": "essences"
+  },
+  "Simulacrum Splinter": {
+    "en": "Simulacrum Splinter",
+    "jp": "シミュラクラムの欠片",
+    "kr": "시뮬라크럼 파편",
+    "tw": "譫妄裂片",
+    "category": "essences"
+  },
+  "Vaal Cultivation Orb": {
+    "en": "Vaal Cultivation Orb",
+    "jp": "ヴァール育成オーブ",
+    "kr": "바알 배양 오브",
+    "tw": "瓦爾培育寶珠",
+    "category": "currency"
+  },
+  "An Audience with the King": {
+    "en": "An Audience with the King",
+    "jp": "王への謁見",
+    "kr": "왕과의 알현",
+    "tw": "覲見帝王",
+    "category": "essences"
+  },
+  "Ancient Potent Liquid Contempt": {
+    "en": "Ancient Potent Liquid Contempt",
+    "jp": "古代の軽蔑",
+    "kr": "고대의 경멸",
+    "tw": "遠古輕蔑",
+    "category": "essences"
+  },
+  "Ancient Potent Liquid Melancholy": {
+    "en": "Ancient Potent Liquid Melancholy",
+    "jp": "古代の憂鬱",
+    "kr": "고대의 우울",
+    "tw": "遠古憂鬱",
+    "category": "essences"
+  },
+  "Atziri's Soul Core of Alacrity": {
+    "en": "Atziri's Soul Core of Alacrity",
+    "jp": "Alacrityのソウルコア",
+    "kr": "Alacrity의 영혼 핵",
+    "tw": "Alacrity靈魂核心",
+    "category": "runes"
+  },
+  "Atziri's Soul Core of Inoculation": {
+    "en": "Atziri's Soul Core of Inoculation",
+    "jp": "Inoculationのソウルコア",
+    "kr": "Inoculation의 영혼 핵",
+    "tw": "Inoculation靈魂核心",
+    "category": "runes"
+  },
+  "Breach Ring": {
+    "en": "Breach Ring",
+    "jp": "ブリーチリング",
+    "kr": "균열 반지",
+    "tw": "裂痕戒指",
+    "category": "bases"
+  },
+  "Breachstone": {
+    "en": "Breachstone",
+    "jp": "ブリーチストーン",
+    "kr": "균열석",
+    "tw": "裂痕石",
+    "category": "essences"
+  },
+  "Concentrated Liquid Fear": {
+    "en": "Concentrated Liquid Fear",
+    "jp": "濃縮された恐怖",
+    "kr": "농축된 공포",
+    "tw": "濃縮恐懼",
+    "category": "essences"
+  },
+  "Concentrated Liquid Suffering": {
+    "en": "Concentrated Liquid Suffering",
+    "jp": "濃縮された苦悩",
+    "kr": "농축된 고통",
+    "tw": "濃縮苦難",
+    "category": "essences"
+  },
+  "Cowardly Fate": {
+    "en": "Cowardly Fate",
+    "jp": "臆病な運命",
+    "kr": "비겁한 운명",
+    "tw": "怯懦命運",
+    "category": "essences"
+  },
+  "Deadly Fate": {
+    "en": "Deadly Fate",
+    "jp": "死の運命",
+    "kr": "치명적인 운명",
+    "tw": "致命命運",
+    "category": "essences"
+  },
+  "Essence of Horror": {
+    "en": "Essence of Horror",
+    "jp": "恐怖のエッセンス",
+    "kr": "공포의 에센스",
+    "tw": "恐懼精華",
+    "category": "essences"
+  },
+  "Essence of Hysteria": {
+    "en": "Essence of Hysteria",
+    "jp": "ヒステリーのエッセンス",
+    "kr": "히스테리의 에센스",
+    "tw": "歇斯底里精華",
+    "category": "essences"
+  },
+  "Essence of Insanity": {
+    "en": "Essence of Insanity",
+    "jp": "狂気のエッセンス",
+    "kr": "광기의 에센스",
+    "tw": "瘋狂精華",
+    "category": "essences"
+  },
+  "Essence of the Breach": {
+    "en": "Essence of the Breach",
+    "jp": "ブリーチのエッセンス",
+    "kr": "균열의 에센스",
+    "tw": "裂痕精華",
+    "category": "essences"
+  },
+  "Fracturing Orb": {
+    "en": "Fracturing Orb",
+    "jp": "フラクチャーオーブ",
+    "kr": "분열의 오브",
+    "tw": "破裂石",
+    "category": "currency"
+  },
+  "Grand Regalia": {
+    "en": "Grand Regalia",
+    "jp": "グランドレガリア",
+    "kr": "웅장한 예복",
+    "tw": "宏偉華服",
+    "category": "uniques"
+  },
+  "Greater Chaos Orb": {
+    "en": "Greater Chaos Orb",
+    "jp": "上級混沌のオーブ",
+    "kr": "상급 카오스 오브",
+    "tw": "高階混沌石",
+    "category": "currency"
+  },
+  "Guatelitzi's Soul Core of Endurance": {
+    "en": "Guatelitzi's Soul Core of Endurance",
+    "jp": "Enduranceのソウルコア",
+    "kr": "Endurance의 영혼 핵",
+    "tw": "Endurance靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Abundance": {
+    "en": "Jiquani's Soul Core of Abundance",
+    "jp": "Abundanceのソウルコア",
+    "kr": "Abundance의 영혼 핵",
+    "tw": "Abundance靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Automation": {
+    "en": "Jiquani's Soul Core of Automation",
+    "jp": "Automationのソウルコア",
+    "kr": "Automation의 영혼 핵",
+    "tw": "Automation靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Malediction": {
+    "en": "Jiquani's Soul Core of Malediction",
+    "jp": "Maledictionのソウルコア",
+    "kr": "Malediction의 영혼 핵",
+    "tw": "Malediction靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Munitions": {
+    "en": "Jiquani's Soul Core of Munitions",
+    "jp": "Munitionsのソウルコア",
+    "kr": "Munitions의 영혼 핵",
+    "tw": "Munitions靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Quaking": {
+    "en": "Jiquani's Soul Core of Quaking",
+    "jp": "Quakingのソウルコア",
+    "kr": "Quaking의 영혼 핵",
+    "tw": "Quaking靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Radiance": {
+    "en": "Jiquani's Soul Core of Radiance",
+    "jp": "Radianceのソウルコア",
+    "kr": "Radiance의 영혼 핵",
+    "tw": "Radiance靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Rallying": {
+    "en": "Jiquani's Soul Core of Rallying",
+    "jp": "Rallyingのソウルコア",
+    "kr": "Rallying의 영혼 핵",
+    "tw": "Rallying靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Rippling": {
+    "en": "Jiquani's Soul Core of Rippling",
+    "jp": "Ripplingのソウルコア",
+    "kr": "Rippling의 영혼 핵",
+    "tw": "Rippling靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Snares": {
+    "en": "Jiquani's Soul Core of Snares",
+    "jp": "Snaresのソウルコア",
+    "kr": "Snares의 영혼 핵",
+    "tw": "Snares靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Squalls": {
+    "en": "Jiquani's Soul Core of Squalls",
+    "jp": "Squallsのソウルコア",
+    "kr": "Squalls의 영혼 핵",
+    "tw": "Squalls靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Targeting": {
+    "en": "Jiquani's Soul Core of Targeting",
+    "jp": "Targetingのソウルコア",
+    "kr": "Targeting의 영혼 핵",
+    "tw": "Targeting靈魂核心",
+    "category": "runes"
+  },
+  "Jiquani's Soul Core of Thundering": {
+    "en": "Jiquani's Soul Core of Thundering",
+    "jp": "Thunderingのソウルコア",
+    "kr": "Thundering의 영혼 핵",
+    "tw": "Thundering靈魂核心",
+    "category": "runes"
+  },
+  "Omen of Abyssal Echoes": {
+    "en": "Omen of Abyssal Echoes",
+    "jp": "深淵の残響のお告げ",
+    "kr": "심연의 메아리 징조",
+    "tw": "深淵迴響之預兆",
+    "category": "omens"
+  },
+  "Omen of Corruption": {
+    "en": "Omen of Corruption",
+    "jp": "堕落のお告げ",
+    "kr": "타락의 징조",
+    "tw": "腐化之預兆",
+    "category": "omens"
+  },
+  "Omen of Putrefaction": {
+    "en": "Omen of Putrefaction",
+    "jp": "腐敗のお告げ",
+    "kr": "부패의 징조",
+    "tw": "腐朽之預兆",
+    "category": "omens"
+  },
+  "Omen of Sanctification": {
+    "en": "Omen of Sanctification",
+    "jp": "聖別のお告げ",
+    "kr": "성화의 징조",
+    "tw": "聖化之預兆",
+    "category": "omens"
+  },
+  "Orb of Annulment": {
+    "en": "Orb of Annulment",
+    "jp": "消滅のオーブ",
+    "kr": "소멸의 오브",
+    "tw": "無效石",
+    "category": "currency"
+  },
+  "Perfect Body Rune": {
+    "en": "Perfect Body Rune",
+    "jp": "完璧な肉体のルーン",
+    "kr": "완벽한 육체의 룬",
+    "tw": "完美肉體符文",
+    "category": "runes"
+  },
+  "Perfect Desert Rune": {
+    "en": "Perfect Desert Rune",
+    "jp": "完璧な砂漠のルーン",
+    "kr": "완벽한 사막의 룬",
+    "tw": "完美沙漠符文",
+    "category": "runes"
+  },
+  "Perfect Essence of Electricity": {
+    "en": "Perfect Essence of Electricity",
+    "jp": "完璧な電撃のエッセンス",
+    "kr": "완벽한 번개의 에센스",
+    "tw": "完美雷電精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Haste": {
+    "en": "Perfect Essence of Haste",
+    "jp": "完璧なヘイストのエッセンス",
+    "kr": "완벽한 가속의 에센스",
+    "tw": "完美急速精華",
+    "category": "essences"
+  },
+  "Perfect Glacial Rune": {
+    "en": "Perfect Glacial Rune",
+    "jp": "完璧な氷河のルーン",
+    "kr": "완벽한 빙하의 룬",
+    "tw": "完美冰川符文",
+    "category": "runes"
+  },
+  "Perfect Inspiration Rune": {
+    "en": "Perfect Inspiration Rune",
+    "jp": "完璧な霊感のルーン",
+    "kr": "완벽한 영감의 룬",
+    "tw": "完美靈感符文",
+    "category": "runes"
+  },
+  "Perfect Iron Rune": {
+    "en": "Perfect Iron Rune",
+    "jp": "完璧な鉄のルーン",
+    "kr": "완벽한 철의 룬",
+    "tw": "完美鋼鐵符文",
+    "category": "runes"
+  },
+  "Perfect Regal Orb": {
+    "en": "Perfect Regal Orb",
+    "jp": "完璧な王者のオーブ",
+    "kr": "완벽한 제왕의 오브",
+    "tw": "完美富豪石",
+    "category": "currency"
+  },
+  "Perfect Resolve Rune": {
+    "en": "Perfect Resolve Rune",
+    "jp": "完璧な決意のルーン",
+    "kr": "완벽한 결의의 룬",
+    "tw": "完美決心符文",
+    "category": "runes"
+  },
+  "Perfect Robust Rune": {
+    "en": "Perfect Robust Rune",
+    "jp": "完璧な頑健のルーン",
+    "kr": "완벽한 강건의 룬",
+    "tw": "完美強健符文",
+    "category": "runes"
+  },
+  "Perfect Storm Rune": {
+    "en": "Perfect Storm Rune",
+    "jp": "完璧な嵐のルーン",
+    "kr": "완벽한 폭풍의 룬",
+    "tw": "完美風暴符文",
+    "category": "runes"
+  },
+  "Potent Liquid Contempt": {
+    "en": "Potent Liquid Contempt",
+    "jp": "蒸留された軽蔑",
+    "kr": "정제된 경멸",
+    "tw": "精煉輕蔑",
+    "category": "essences"
+  },
+  "Potent Liquid Ferocity": {
+    "en": "Potent Liquid Ferocity",
+    "jp": "蒸留された獰猛",
+    "kr": "정제된 흉포",
+    "tw": "精煉兇猛",
+    "category": "essences"
+  },
+  "Quipolatl's Soul Core of Flow": {
+    "en": "Quipolatl's Soul Core of Flow",
+    "jp": "Flowのソウルコア",
+    "kr": "Flow의 영혼 핵",
+    "tw": "Flow靈魂核心",
+    "category": "runes"
+  },
+  "Refined Necrotic Catalyst": {
+    "en": "Refined Necrotic Catalyst",
+    "jp": "精製された壊死のカタリスト",
+    "kr": "정제된 괴사의 기폭제",
+    "tw": "精煉死靈催化劑",
+    "category": "essences"
+  },
+  "Refined Tul's Catalyst": {
+    "en": "Refined Tul's Catalyst",
+    "jp": "精製されたトゥルのカタリスト",
+    "kr": "정제된 툴의 기폭제",
+    "tw": "精煉托爾催化劑",
+    "category": "essences"
+  },
+  "Sibilant Catalyst": {
+    "en": "Sibilant Catalyst",
+    "jp": "シビラントのカタリスト",
+    "kr": "치찰음의 기폭제",
+    "tw": "嘶鳴催化劑",
+    "category": "essences"
+  },
+  "Simulacrum": {
+    "en": "Simulacrum",
+    "jp": "シミュラクラム",
+    "kr": "시뮬라크럼",
+    "tw": "幻像異界",
+    "category": "essences"
+  },
+  "Soul Core of Azcapa": {
+    "en": "Soul Core of Azcapa",
+    "jp": "Azcapaのソウルコア",
+    "kr": "Azcapa의 영혼 핵",
+    "tw": "Azcapa靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Citaqualotl": {
+    "en": "Soul Core of Citaqualotl",
+    "jp": "Citaqualotlのソウルコア",
+    "kr": "Citaqualotl의 영혼 핵",
+    "tw": "Citaqualotl靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Jiquani": {
+    "en": "Soul Core of Jiquani",
+    "jp": "Jiquaniのソウルコア",
+    "kr": "Jiquani의 영혼 핵",
+    "tw": "Jiquani靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Quipolatl": {
+    "en": "Soul Core of Quipolatl",
+    "jp": "Quipolatlのソウルコア",
+    "kr": "Quipolatl의 영혼 핵",
+    "tw": "Quipolatl靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Tacati": {
+    "en": "Soul Core of Tacati",
+    "jp": "Tacatiのソウルコア",
+    "kr": "Tacati의 영혼 핵",
+    "tw": "Tacati靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Ticaba": {
+    "en": "Soul Core of Ticaba",
+    "jp": "Ticabaのソウルコア",
+    "kr": "Ticaba의 영혼 핵",
+    "tw": "Ticaba靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Vizoma": {
+    "en": "Soul Core of Vizoma",
+    "jp": "Vizomaのソウルコア",
+    "kr": "Vizoma의 영혼 핵",
+    "tw": "Vizoma靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Zantipi": {
+    "en": "Soul Core of Zantipi",
+    "jp": "Zantipiのソウルコア",
+    "kr": "Zantipi의 영혼 핵",
+    "tw": "Zantipi靈魂核心",
+    "category": "runes"
+  },
+  "Tzamoto's Soul Core of Ferocity": {
+    "en": "Tzamoto's Soul Core of Ferocity",
+    "jp": "Ferocityのソウルコア",
+    "kr": "Ferocity의 영혼 핵",
+    "tw": "Ferocity靈魂核心",
+    "category": "runes"
+  },
+  "Victorious Fate": {
+    "en": "Victorious Fate",
+    "jp": "勝利の運命",
+    "kr": "승리의 운명",
+    "tw": "勝利命運",
+    "category": "essences"
+  },
+  "Xopec's Soul Core of Power": {
+    "en": "Xopec's Soul Core of Power",
+    "jp": "Powerのソウルコア",
+    "kr": "Power의 영혼 핵",
+    "tw": "Power靈魂核心",
+    "category": "runes"
+  },
+  "Antler Focus": {
+    "en": "Antler Focus",
+    "jp": "アントラーフォーカス",
+    "kr": "사슴뿔 집중구",
+    "tw": "鹿角法器",
+    "category": "uniques"
+  },
+  "Artillery Bow": {
+    "en": "Artillery Bow",
+    "jp": "アーティラリーボウ",
+    "kr": "포병 활",
+    "tw": "火砲之弓",
+    "category": "uniques"
+  },
+  "Atmohua's Soul Core of Retreat": {
+    "en": "Atmohua's Soul Core of Retreat",
+    "jp": "Retreatのソウルコア",
+    "kr": "Retreat의 영혼 핵",
+    "tw": "Retreat靈魂核心",
+    "category": "runes"
+  },
+  "Barricade Tower Shield": {
+    "en": "Barricade Tower Shield",
+    "jp": "バリケードタワーシールド",
+    "kr": "바리케이드 타워 실드",
+    "tw": "壁壘塔盾",
+    "category": "uniques"
+  },
+  "Broadhead Quiver": {
+    "en": "Broadhead Quiver",
+    "jp": "ブロードヘッド矢筒",
+    "kr": "광두 화살통",
+    "tw": "寬頭箭袋",
+    "category": "uniques"
+  },
+  "Bronze Greaves": {
+    "en": "Bronze Greaves",
+    "jp": "ブロンズグリーヴ",
+    "kr": "청동 각반",
+    "tw": "青銅脛甲",
+    "category": "uniques"
+  },
+  "Chaos Orb": {
+    "en": "Chaos Orb",
+    "jp": "混沌のオーブ",
+    "kr": "카오스 오브",
+    "tw": "混沌石",
+    "category": "currency"
+  },
+  "Cholotl's Soul Core of War": {
+    "en": "Cholotl's Soul Core of War",
+    "jp": "Warのソウルコア",
+    "kr": "War의 영혼 핵",
+    "tw": "War靈魂核心",
+    "category": "runes"
+  },
+  "Citaqualotl's Soul Core of Foulness": {
+    "en": "Citaqualotl's Soul Core of Foulness",
+    "jp": "Foulnessのソウルコア",
+    "kr": "Foulness의 영혼 핵",
+    "tw": "Foulness靈魂核心",
+    "category": "runes"
+  },
+  "Composite Bow": {
+    "en": "Composite Bow",
+    "jp": "コンポジットボウ",
+    "kr": "합성 활",
+    "tw": "複合弓",
+    "category": "uniques"
+  },
+  "Crescent Quarterstaff": {
+    "en": "Crescent Quarterstaff",
+    "jp": "クレセントクォータースタッフ",
+    "kr": "초승달 육척봉",
+    "tw": "新月細杖",
+    "category": "uniques"
+  },
+  "Doubled Gauntlets": {
+    "en": "Doubled Gauntlets",
+    "jp": "ダブルドガントレット",
+    "kr": "이중 건틀릿",
+    "tw": "雙層護手",
+    "category": "uniques"
+  },
+  "Emblem Crest Shield": {
+    "en": "Emblem Crest Shield",
+    "jp": "エンブレムクレストシールド",
+    "kr": "문장 문양 방패",
+    "tw": "徽記紋章盾",
+    "category": "uniques"
+  },
+  "Esh's Catalyst": {
+    "en": "Esh's Catalyst",
+    "jp": "エシュのカタリスト",
+    "kr": "에쉬의 기폭제",
+    "tw": "艾許催化劑",
+    "category": "essences"
+  },
+  "Essence of Enhancement": {
+    "en": "Essence of Enhancement",
+    "jp": "強化のエッセンス",
+    "kr": "강화의 에센스",
+    "tw": "強化精華",
+    "category": "essences"
+  },
+  "Estazunti's Soul Core of Convalescence": {
+    "en": "Estazunti's Soul Core of Convalescence",
+    "jp": "Convalescenceのソウルコア",
+    "kr": "Convalescence의 영혼 핵",
+    "tw": "Convalescence靈魂核心",
+    "category": "runes"
+  },
+  "Full Plate": {
+    "en": "Full Plate",
+    "jp": "フルプレート",
+    "kr": "전신 판금 갑옷",
+    "tw": "重裝鎧甲",
+    "category": "uniques"
+  },
+  "Gemcutter's Prism": {
+    "en": "Gemcutter's Prism",
+    "jp": "ジェムカッターのプリズム",
+    "kr": "세공사의 프리즘",
+    "tw": "寶石匠的稜鏡",
+    "category": "currency"
+  },
+  "Greater Essence of Opulence": {
+    "en": "Greater Essence of Opulence",
+    "jp": "上級富裕のエッセンス",
+    "kr": "상급 풍요의 에센스",
+    "tw": "高階富足精華",
+    "category": "essences"
+  },
+  "Greater Jeweller's Orb": {
+    "en": "Greater Jeweller's Orb",
+    "jp": "上級宝飾職人のオーブ",
+    "kr": "상급 쥬얼러 오브",
+    "tw": "高階工匠珠寶石",
+    "category": "currency"
+  },
+  "Hayoxi's Soul Core of Heatproofing": {
+    "en": "Hayoxi's Soul Core of Heatproofing",
+    "jp": "Heatproofingのソウルコア",
+    "kr": "Heatproofing의 영혼 핵",
+    "tw": "Heatproofing靈魂核心",
+    "category": "runes"
+  },
+  "Heavy Crown": {
+    "en": "Heavy Crown",
+    "jp": "ヘビークラウン",
+    "kr": "무거운 왕관",
+    "tw": "沉重王冠",
+    "category": "uniques"
+  },
+  "Hunter Hood": {
+    "en": "Hunter Hood",
+    "jp": "ハンターフード",
+    "kr": "사냥꾼의 두건",
+    "tw": "獵者之帽",
+    "category": "uniques"
+  },
+  "Iron Buckler": {
+    "en": "Iron Buckler",
+    "jp": "アイアンバックラー",
+    "kr": "철 버클러",
+    "tw": "鐵製輕盾",
+    "category": "uniques"
+  },
+  "Iron Cuirass": {
+    "en": "Iron Cuirass",
+    "jp": "アイアンキュイラス",
+    "kr": "철 흉갑",
+    "tw": "鐵製胸甲",
+    "category": "uniques"
+  },
+  "Iron Greaves": {
+    "en": "Iron Greaves",
+    "jp": "アイアングリーヴ",
+    "kr": "철 각반",
+    "tw": "鐵製脛甲",
+    "category": "uniques"
+  },
+  "Maraketh Cuirass": {
+    "en": "Maraketh Cuirass",
+    "jp": "マラケスキュイラス",
+    "kr": "마라케스 흉갑",
+    "tw": "馬拉克斯胸甲",
+    "category": "uniques"
+  },
+  "Martyr Crown": {
+    "en": "Martyr Crown",
+    "jp": "マータークラウン",
+    "kr": "순교자의 왕관",
+    "tw": "殉道者王冠",
+    "category": "uniques"
+  },
+  "Necrotic Catalyst": {
+    "en": "Necrotic Catalyst",
+    "jp": "壊死のカタリスト",
+    "kr": "괴사의 기폭제",
+    "tw": "死靈催化劑",
+    "category": "essences"
+  },
+  "Omen of Amelioration": {
+    "en": "Omen of Amelioration",
+    "jp": "改善のお告げ",
+    "kr": "개선의 징조",
+    "tw": "改善之預兆",
+    "category": "omens"
+  },
+  "Omen of Catalysing Exaltation": {
+    "en": "Omen of Catalysing Exaltation",
+    "jp": "触媒高貴のお告げ",
+    "kr": "촉매 고양의 징조",
+    "tw": "催化崇高之預兆",
+    "category": "omens"
+  },
+  "Omen of Dextral Exaltation": {
+    "en": "Omen of Dextral Exaltation",
+    "jp": "右方高貴のお告げ",
+    "kr": "우측 고양의 징조",
+    "tw": "右旋崇高之預兆",
+    "category": "omens"
+  },
+  "Omen of Greater Exaltation": {
+    "en": "Omen of Greater Exaltation",
+    "jp": "大いなる高貴のお告げ",
+    "kr": "거대한 고양의 징조",
+    "tw": "高階崇高之預兆",
+    "category": "omens"
+  },
+  "Omen of Reinforcements": {
+    "en": "Omen of Reinforcements",
+    "jp": "援軍のお告げ",
+    "kr": "증원의 징조",
+    "tw": "增援之預兆",
+    "category": "omens"
+  },
+  "Omen of Secret Compartments": {
+    "en": "Omen of Secret Compartments",
+    "jp": "隠し部屋のお告げ",
+    "kr": "비밀 공간의 징조",
+    "tw": "密室之預兆",
+    "category": "omens"
+  },
+  "Omen of Sinistral Exaltation": {
+    "en": "Omen of Sinistral Exaltation",
+    "jp": "左方高貴のお告げ",
+    "kr": "좌측 고양의 징조",
+    "tw": "左旋崇高之預兆",
+    "category": "omens"
+  },
+  "Omen of the Ancients": {
+    "en": "Omen of the Ancients",
+    "jp": "古代のお告げ",
+    "kr": "고대인의 징조",
+    "tw": "遠古之預兆",
+    "category": "omens"
+  },
+  "Omen of the Blessed": {
+    "en": "Omen of the Blessed",
+    "jp": "祝福されし者のお告げ",
+    "kr": "축복받은 자의 징조",
+    "tw": "受祝之預兆",
+    "category": "omens"
+  },
+  "Omen of the Hunt": {
+    "en": "Omen of the Hunt",
+    "jp": "狩猟のお告げ",
+    "kr": "사냥의 징조",
+    "tw": "狩獵之預兆",
+    "category": "omens"
+  },
+  "Orb of Chance": {
+    "en": "Orb of Chance",
+    "jp": "チャンスのオーブ",
+    "kr": "기회의 오브",
+    "tw": "機會石",
+    "category": "currency"
+  },
+  "Pathfinder Coat": {
+    "en": "Pathfinder Coat",
+    "jp": "パスファインダーコート",
+    "kr": "패스파인더 코트",
+    "tw": "追獵者外套",
+    "category": "uniques"
+  },
+  "Perfect Essence of Abrasion": {
+    "en": "Perfect Essence of Abrasion",
+    "jp": "完璧な摩耗のエッセンス",
+    "kr": "완벽한 마모의 에센스",
+    "tw": "完美磨損精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Alacrity": {
+    "en": "Perfect Essence of Alacrity",
+    "jp": "完璧な敏捷のエッセンス",
+    "kr": "완벽한 민첩의 에센스",
+    "tw": "完美迅捷精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Battle": {
+    "en": "Perfect Essence of Battle",
+    "jp": "完璧な戦闘のエッセンス",
+    "kr": "완벽한 전투의 에센스",
+    "tw": "完美戰鬥精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Command": {
+    "en": "Perfect Essence of Command",
+    "jp": "完璧な指揮のエッセンス",
+    "kr": "완벽한 지휘의 에센스",
+    "tw": "完美號令精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Enhancement": {
+    "en": "Perfect Essence of Enhancement",
+    "jp": "完璧な強化のエッセンス",
+    "kr": "완벽한 강화의 에센스",
+    "tw": "完美強化精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Flames": {
+    "en": "Perfect Essence of Flames",
+    "jp": "完璧な炎のエッセンス",
+    "kr": "완벽한 화염의 에센스",
+    "tw": "完美烈焰精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Grounding": {
+    "en": "Perfect Essence of Grounding",
+    "jp": "完璧な接地のエッセンス",
+    "kr": "완벽한 접지의 에센스",
+    "tw": "完美接地精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Ice": {
+    "en": "Perfect Essence of Ice",
+    "jp": "完璧な氷のエッセンス",
+    "kr": "완벽한 냉기의 에센스",
+    "tw": "完美寒冰精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Insulation": {
+    "en": "Perfect Essence of Insulation",
+    "jp": "完璧な絶縁のエッセンス",
+    "kr": "완벽한 절연의 에센스",
+    "tw": "完美絕緣精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Opulence": {
+    "en": "Perfect Essence of Opulence",
+    "jp": "完璧な富裕のエッセンス",
+    "kr": "완벽한 풍요의 에센스",
+    "tw": "完美富足精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Ruin": {
+    "en": "Perfect Essence of Ruin",
+    "jp": "完璧な破滅のエッセンス",
+    "kr": "완벽한 파멸의 에센스",
+    "tw": "完美毀滅精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Seeking": {
+    "en": "Perfect Essence of Seeking",
+    "jp": "完璧な探求のエッセンス",
+    "kr": "완벽한 탐구의 에센스",
+    "tw": "完美追尋精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Sorcery": {
+    "en": "Perfect Essence of Sorcery",
+    "jp": "完璧な魔術のエッセンス",
+    "kr": "완벽한 마술의 에센스",
+    "tw": "完美巫術精華",
+    "category": "essences"
+  },
+  "Perfect Essence of Thawing": {
+    "en": "Perfect Essence of Thawing",
+    "jp": "完璧な解凍のエッセンス",
+    "kr": "완벽한 해동의 에센스",
+    "tw": "完美融解精華",
+    "category": "essences"
+  },
+  "Perfect Essence of the Body": {
+    "en": "Perfect Essence of the Body",
+    "jp": "完璧な肉体のエッセンス",
+    "kr": "완벽한 육체의 에센스",
+    "tw": "完美肉體精華",
+    "category": "essences"
+  },
+  "Perfect Essence of the Infinite": {
+    "en": "Perfect Essence of the Infinite",
+    "jp": "完璧な無限のエッセンス",
+    "kr": "완벽한 무한의 에센스",
+    "tw": "完美無盡精華",
+    "category": "essences"
+  },
+  "Perfect Essence of the Mind": {
+    "en": "Perfect Essence of the Mind",
+    "jp": "完璧な精神のエッセンス",
+    "kr": "완벽한 정신의 에센스",
+    "tw": "完美心靈精華",
+    "category": "essences"
+  },
+  "Perfect Orb of Augmentation": {
+    "en": "Perfect Orb of Augmentation",
+    "jp": "完璧な増強のオーブ",
+    "kr": "완벽한 확장의 오브",
+    "tw": "完美增幅石",
+    "category": "currency"
+  },
+  "Perfect Orb of Transmutation": {
+    "en": "Perfect Orb of Transmutation",
+    "jp": "完璧な変成のオーブ",
+    "kr": "완벽한 변화의 오브",
+    "tw": "完美蛻變石",
+    "category": "currency"
+  },
+  "Reaver Catalyst": {
+    "en": "Reaver Catalyst",
+    "jp": "リーヴァーのカタリスト",
+    "kr": "약탈자의 기폭제",
+    "tw": "掠奪者催化劑",
+    "category": "essences"
+  },
+  "Refined Adaptive Catalyst": {
+    "en": "Refined Adaptive Catalyst",
+    "jp": "精製された適応のカタリスト",
+    "kr": "정제된 적응의 기폭제",
+    "tw": "精煉適應催化劑",
+    "category": "essences"
+  },
+  "Refined Carapace Catalyst": {
+    "en": "Refined Carapace Catalyst",
+    "jp": "精製された甲殻のカタリスト",
+    "kr": "정제된 갑각의 기폭제",
+    "tw": "精煉甲殼催化劑",
+    "category": "essences"
+  },
+  "Refined Chayula's Catalyst": {
+    "en": "Refined Chayula's Catalyst",
+    "jp": "精製されたチャユラのカタリスト",
+    "kr": "정제된 차율라의 기폭제",
+    "tw": "精煉夏烏拉催化劑",
+    "category": "essences"
+  },
+  "Refined Esh's Catalyst": {
+    "en": "Refined Esh's Catalyst",
+    "jp": "精製されたエシュのカタリスト",
+    "kr": "정제된 에쉬의 기폭제",
+    "tw": "精煉艾許催化劑",
+    "category": "essences"
+  },
+  "Refined Flesh Catalyst": {
+    "en": "Refined Flesh Catalyst",
+    "jp": "精製された肉体のカタリスト",
+    "kr": "정제된 육신의 기폭제",
+    "tw": "精煉血肉催化劑",
+    "category": "essences"
+  },
+  "Refined Neural Catalyst": {
+    "en": "Refined Neural Catalyst",
+    "jp": "精製された神経のカタリスト",
+    "kr": "정제된 신경의 기폭제",
+    "tw": "精煉神經催化劑",
+    "category": "essences"
+  },
+  "Refined Skittering Catalyst": {
+    "en": "Refined Skittering Catalyst",
+    "jp": "精製されたスキッタリングのカタリスト",
+    "kr": "정제된 질주의 기폭제",
+    "tw": "精煉疾走催化劑",
+    "category": "essences"
+  },
+  "Refined Uul-Netol's Catalyst": {
+    "en": "Refined Uul-Netol's Catalyst",
+    "jp": "精製されたウルネトルのカタリスト",
+    "kr": "정제된 울네톨의 기폭제",
+    "tw": "精煉烏爾尼多催化劑",
+    "category": "essences"
+  },
+  "Refined Xoph's Catalyst": {
+    "en": "Refined Xoph's Catalyst",
+    "jp": "精製されたゾフのカタリスト",
+    "kr": "정제된 조프의 기폭제",
+    "tw": "精煉索伏催化劑",
+    "category": "essences"
+  },
+  "Skittering Catalyst": {
+    "en": "Skittering Catalyst",
+    "jp": "スキッタリングのカタリスト",
+    "kr": "질주의 기폭제",
+    "tw": "疾走催化劑",
+    "category": "essences"
+  },
+  "Soul Core of Atmohua": {
+    "en": "Soul Core of Atmohua",
+    "jp": "Atmohuaのソウルコア",
+    "kr": "Atmohua의 영혼 핵",
+    "tw": "Atmohua靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Cholotl": {
+    "en": "Soul Core of Cholotl",
+    "jp": "Cholotlのソウルコア",
+    "kr": "Cholotl의 영혼 핵",
+    "tw": "Cholotl靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Opiloti": {
+    "en": "Soul Core of Opiloti",
+    "jp": "Opilotiのソウルコア",
+    "kr": "Opiloti의 영혼 핵",
+    "tw": "Opiloti靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Puhuarte": {
+    "en": "Soul Core of Puhuarte",
+    "jp": "Puhuarteのソウルコア",
+    "kr": "Puhuarte의 영혼 핵",
+    "tw": "Puhuarte靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Topotante": {
+    "en": "Soul Core of Topotante",
+    "jp": "Topotanteのソウルコア",
+    "kr": "Topotante의 영혼 핵",
+    "tw": "Topotante靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Tzamoto": {
+    "en": "Soul Core of Tzamoto",
+    "jp": "Tzamotoのソウルコア",
+    "kr": "Tzamoto의 영혼 핵",
+    "tw": "Tzamoto靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Xopec": {
+    "en": "Soul Core of Xopec",
+    "jp": "Xopecのソウルコア",
+    "kr": "Xopec의 영혼 핵",
+    "tw": "Xopec靈魂核心",
+    "category": "runes"
+  },
+  "Soul Core of Zalatl": {
+    "en": "Soul Core of Zalatl",
+    "jp": "Zalatlのソウルコア",
+    "kr": "Zalatl의 영혼 핵",
+    "tw": "Zalatl靈魂核心",
+    "category": "runes"
+  },
+  "Tacati's Soul Core of Affliction": {
+    "en": "Tacati's Soul Core of Affliction",
+    "jp": "Afflictionのソウルコア",
+    "kr": "Affliction의 영혼 핵",
+    "tw": "Affliction靈魂核心",
+    "category": "runes"
+  },
+  "Topotante's Soul Core of Dampening": {
+    "en": "Topotante's Soul Core of Dampening",
+    "jp": "Dampeningのソウルコア",
+    "kr": "Dampening의 영혼 핵",
+    "tw": "Dampening靈魂核心",
+    "category": "runes"
+  },
+  "Tul's Catalyst": {
+    "en": "Tul's Catalyst",
+    "jp": "トゥルのカタリスト",
+    "kr": "툴의 기폭제",
+    "tw": "托爾催化劑",
+    "category": "essences"
+  },
+  "Uromoti's Soul Core of Attenuation": {
+    "en": "Uromoti's Soul Core of Attenuation",
+    "jp": "Attenuationのソウルコア",
+    "kr": "Attenuation의 영혼 핵",
+    "tw": "Attenuation靈魂核心",
+    "category": "runes"
+  },
+  "Xipocado's Soul Core of Dominion": {
+    "en": "Xipocado's Soul Core of Dominion",
+    "jp": "Dominionのソウルコア",
+    "kr": "Dominion의 영혼 핵",
+    "tw": "Dominion靈魂核心",
+    "category": "runes"
+  },
+  "Xoph's Catalyst": {
+    "en": "Xoph's Catalyst",
+    "jp": "ゾフのカタリスト",
+    "kr": "조프의 기폭제",
+    "tw": "索伏催化劑",
+    "category": "essences"
+  },
+  "Zalatl's Soul Core of Insulation": {
+    "en": "Zalatl's Soul Core of Insulation",
+    "jp": "Insulationのソウルコア",
+    "kr": "Insulation의 영혼 핵",
+    "tw": "Insulation靈魂核心",
+    "category": "runes"
+  },
+  "Abyssal Cuirass": {
+    "en": "Abyssal Cuirass",
+    "jp": "アビサルキュイラス",
+    "kr": "심연의 흉갑",
+    "tw": "深淵胸甲",
+    "category": "bases"
+  },
+  "Acrid Wand": {
+    "en": "Acrid Wand",
+    "jp": "アクリッドワンド",
+    "kr": "매운 마법봉",
+    "tw": "辛辣法杖",
+    "category": "bases"
+  },
+  "Adaptive Catalyst": {
+    "en": "Adaptive Catalyst",
+    "jp": "適応のカタリスト",
+    "kr": "적응의 기폭제",
+    "tw": "適應催化劑",
+    "category": "essences"
+  },
+  "Adorned Coat": {
+    "en": "Adorned Coat",
+    "jp": "アドーンドコート",
+    "kr": "장식된 코트",
+    "tw": "華麗外套",
+    "category": "bases"
+  },
+  "Aegis Buckler": {
+    "en": "Aegis Buckler",
+    "jp": "イージスバックラー",
+    "kr": "이지스 버클러",
+    "tw": "神盾輕盾",
+    "category": "bases"
+  },
+  "Aegis Quarterstaff": {
+    "en": "Aegis Quarterstaff",
+    "jp": "イージスクォータースタッフ",
+    "kr": "이지스 육척봉",
+    "tw": "神盾細杖",
+    "category": "bases"
+  },
+  "Aeonic Quarterstaff": {
+    "en": "Aeonic Quarterstaff",
+    "jp": "エオニッククォータースタッフ",
+    "kr": "이오닉 육척봉",
+    "tw": "永恆細杖",
+    "category": "bases"
+  },
+  "Altar Robe": {
+    "en": "Altar Robe",
+    "jp": "アルターローブ",
+    "kr": "제단 로브",
+    "tw": "祭壇長袍",
+    "category": "bases"
+  },
+  "Amber Amulet": {
+    "en": "Amber Amulet",
+    "jp": "アンバーアミュレット",
+    "kr": "호박 목걸이",
+    "tw": "琥珀項鍊",
+    "category": "bases"
+  },
+  "Amethyst Ring": {
+    "en": "Amethyst Ring",
+    "jp": "アメジストの指輪",
+    "kr": "자수정 반지",
+    "tw": "紫晶戒指",
+    "category": "bases"
+  },
+  "Ancestral Sword": {
+    "en": "Ancestral Sword",
+    "jp": "アンセストラルソード",
+    "kr": "선조의 검",
+    "tw": "先祖長劍",
+    "category": "bases"
+  },
+  "Ancestral Tiara": {
+    "en": "Ancestral Tiara",
+    "jp": "アンセストラルティアラ",
+    "kr": "선조의 티아라",
+    "tw": "先祖頭冠",
+    "category": "bases"
+  },
+  "Ancient Buckler": {
+    "en": "Ancient Buckler",
+    "jp": "エンシェントバックラー",
+    "kr": "고대 버클러",
+    "tw": "遠古輕盾",
+    "category": "bases"
+  },
+  "Ancient Gauntlets": {
+    "en": "Ancient Gauntlets",
+    "jp": "エンシェントガントレット",
+    "kr": "고대 건틀릿",
+    "tw": "遠古護手",
+    "category": "bases"
+  },
+  "Ancient Potent Liquid Ferocity": {
+    "en": "Ancient Potent Liquid Ferocity",
+    "jp": "古代の獰猛",
+    "kr": "고대의 흉포",
+    "tw": "遠古兇猛",
+    "category": "essences"
+  },
+  "Artificer's Shard": {
+    "en": "Artificer's Shard",
+    "jp": "工匠の欠片",
+    "kr": "장인의 파편",
+    "tw": "工匠石碎片",
+    "category": "currency"
+  },
+  "Attuned Wand": {
+    "en": "Attuned Wand",
+    "jp": "アチューンドワンド",
+    "kr": "조율된 마법봉",
+    "tw": "調諧法杖",
+    "category": "bases"
+  },
+  "Carapace Catalyst": {
+    "en": "Carapace Catalyst",
+    "jp": "甲殻のカタリスト",
+    "kr": "갑각의 기폭제",
+    "tw": "甲殼催化劑",
+    "category": "essences"
+  },
+  "Chayula's Catalyst": {
+    "en": "Chayula's Catalyst",
+    "jp": "チャユラのカタリスト",
+    "kr": "차율라의 기폭제",
+    "tw": "夏烏拉催化劑",
+    "category": "essences"
+  },
+  "Crystal Focus": {
+    "en": "Crystal Focus",
+    "jp": "クリスタルフォーカス",
+    "kr": "수정 집중구",
+    "tw": "水晶法器",
+    "category": "uniques"
+  },
+  "Djinn Barya": {
+    "en": "Djinn Barya",
+    "jp": "ジンのバリャ",
+    "kr": "진 바리아",
+    "tw": "巨靈之幣",
+    "category": "other"
+  },
+  "Dualstring Bow": {
+    "en": "Dualstring Bow",
+    "jp": "デュアルストリングボウ",
+    "kr": "이중 시위 활",
+    "tw": "雙弦弓",
+    "category": "uniques"
+  },
+  "Essence of Abrasion": {
+    "en": "Essence of Abrasion",
+    "jp": "摩耗のエッセンス",
+    "kr": "마모의 에센스",
+    "tw": "磨損精華",
+    "category": "essences"
+  },
+  "Essence of Alacrity": {
+    "en": "Essence of Alacrity",
+    "jp": "敏捷のエッセンス",
+    "kr": "민첩의 에센스",
+    "tw": "迅捷精華",
+    "category": "essences"
+  },
+  "Essence of Battle": {
+    "en": "Essence of Battle",
+    "jp": "戦闘のエッセンス",
+    "kr": "전투의 에센스",
+    "tw": "戰鬥精華",
+    "category": "essences"
+  },
+  "Essence of Command": {
+    "en": "Essence of Command",
+    "jp": "指揮のエッセンス",
+    "kr": "지휘의 에센스",
+    "tw": "號令精華",
+    "category": "essences"
+  },
+  "Essence of Electricity": {
+    "en": "Essence of Electricity",
+    "jp": "電撃のエッセンス",
+    "kr": "번개의 에센스",
+    "tw": "雷電精華",
+    "category": "essences"
+  },
+  "Essence of Flames": {
+    "en": "Essence of Flames",
+    "jp": "炎のエッセンス",
+    "kr": "화염의 에센스",
+    "tw": "烈焰精華",
+    "category": "essences"
+  },
+  "Essence of Grounding": {
+    "en": "Essence of Grounding",
+    "jp": "接地のエッセンス",
+    "kr": "접지의 에센스",
+    "tw": "接地精華",
+    "category": "essences"
+  },
+  "Essence of Haste": {
+    "en": "Essence of Haste",
+    "jp": "ヘイストのエッセンス",
+    "kr": "가속의 에센스",
+    "tw": "急速精華",
+    "category": "essences"
+  },
+  "Essence of Ice": {
+    "en": "Essence of Ice",
+    "jp": "氷のエッセンス",
+    "kr": "냉기의 에센스",
+    "tw": "寒冰精華",
+    "category": "essences"
+  },
+  "Essence of Insulation": {
+    "en": "Essence of Insulation",
+    "jp": "絶縁のエッセンス",
+    "kr": "절연의 에센스",
+    "tw": "絕緣精華",
+    "category": "essences"
+  },
+  "Essence of Opulence": {
+    "en": "Essence of Opulence",
+    "jp": "富裕のエッセンス",
+    "kr": "풍요의 에센스",
+    "tw": "富足精華",
+    "category": "essences"
+  },
+  "Essence of Ruin": {
+    "en": "Essence of Ruin",
+    "jp": "破滅のエッセンス",
+    "kr": "파멸의 에센스",
+    "tw": "毀滅精華",
+    "category": "essences"
+  },
+  "Essence of Seeking": {
+    "en": "Essence of Seeking",
+    "jp": "探求のエッセンス",
+    "kr": "탐구의 에센스",
+    "tw": "追尋精華",
+    "category": "essences"
+  },
+  "Essence of Sorcery": {
+    "en": "Essence of Sorcery",
+    "jp": "魔術のエッセンス",
+    "kr": "마술의 에센스",
+    "tw": "巫術精華",
+    "category": "essences"
+  },
+  "Essence of Thawing": {
+    "en": "Essence of Thawing",
+    "jp": "解凍のエッセンス",
+    "kr": "해동의 에센스",
+    "tw": "融解精華",
+    "category": "essences"
+  },
+  "Essence of the Body": {
+    "en": "Essence of the Body",
+    "jp": "肉体のエッセンス",
+    "kr": "육체의 에센스",
+    "tw": "肉體精華",
+    "category": "essences"
+  },
+  "Essence of the Infinite": {
+    "en": "Essence of the Infinite",
+    "jp": "無限のエッセンス",
+    "kr": "무한의 에센스",
+    "tw": "無盡精華",
+    "category": "essences"
+  },
+  "Essence of the Mind": {
+    "en": "Essence of the Mind",
+    "jp": "精神のエッセンス",
+    "kr": "정신의 에센스",
+    "tw": "心靈精華",
+    "category": "essences"
+  },
+  "Exalted Orb": {
+    "en": "Exalted Orb",
+    "jp": "高貴なオーブ",
+    "kr": "엑잘티드 오브",
+    "tw": "崇高石",
+    "category": "currency"
+  },
+  "Fierce Greathelm": {
+    "en": "Fierce Greathelm",
+    "jp": "フィアースグレートヘルム",
+    "kr": "사나운 그레이트헬름",
+    "tw": "兇猛巨盔",
+    "category": "bases"
+  },
+  "Flesh Catalyst": {
+    "en": "Flesh Catalyst",
+    "jp": "肉体のカタリスト",
+    "kr": "육신의 기폭제",
+    "tw": "血肉催化劑",
+    "category": "essences"
+  },
+  "Gemini Bow": {
+    "en": "Gemini Bow",
+    "jp": "ジェミニボウ",
+    "kr": "쌍둥이 활",
+    "tw": "雙子之弓",
+    "category": "bases"
+  },
+  "Gold Ring": {
+    "en": "Gold Ring",
+    "jp": "ゴールドの指輪",
+    "kr": "금 반지",
+    "tw": "金戒指",
+    "category": "bases"
+  },
+  "Gothic Quarterstaff": {
+    "en": "Gothic Quarterstaff",
+    "jp": "ゴシッククォータースタッフ",
+    "kr": "고딕 육척봉",
+    "tw": "哥德細杖",
+    "category": "uniques"
+  },
+  "Greater Essence of Abrasion": {
+    "en": "Greater Essence of Abrasion",
+    "jp": "上級摩耗のエッセンス",
+    "kr": "상급 마모의 에센스",
+    "tw": "高階磨損精華",
+    "category": "essences"
+  },
+  "Greater Essence of Alacrity": {
+    "en": "Greater Essence of Alacrity",
+    "jp": "上級敏捷のエッセンス",
+    "kr": "상급 민첩의 에센스",
+    "tw": "高階迅捷精華",
+    "category": "essences"
+  },
+  "Greater Essence of Battle": {
+    "en": "Greater Essence of Battle",
+    "jp": "上級戦闘のエッセンス",
+    "kr": "상급 전투의 에센스",
+    "tw": "高階戰鬥精華",
+    "category": "essences"
+  },
+  "Greater Essence of Command": {
+    "en": "Greater Essence of Command",
+    "jp": "上級指揮のエッセンス",
+    "kr": "상급 지휘의 에센스",
+    "tw": "高階號令精華",
+    "category": "essences"
+  },
+  "Greater Essence of Electricity": {
+    "en": "Greater Essence of Electricity",
+    "jp": "上級電撃のエッセンス",
+    "kr": "상급 번개의 에센스",
+    "tw": "高階雷電精華",
+    "category": "essences"
+  },
+  "Greater Essence of Enhancement": {
+    "en": "Greater Essence of Enhancement",
+    "jp": "上級強化のエッセンス",
+    "kr": "상급 강화의 에센스",
+    "tw": "高階強化精華",
+    "category": "essences"
+  },
+  "Greater Essence of Flames": {
+    "en": "Greater Essence of Flames",
+    "jp": "上級炎のエッセンス",
+    "kr": "상급 화염의 에센스",
+    "tw": "高階烈焰精華",
+    "category": "essences"
+  },
+  "Greater Essence of Grounding": {
+    "en": "Greater Essence of Grounding",
+    "jp": "上級接地のエッセンス",
+    "kr": "상급 접지의 에센스",
+    "tw": "高階接地精華",
+    "category": "essences"
+  },
+  "Greater Essence of Haste": {
+    "en": "Greater Essence of Haste",
+    "jp": "上級ヘイストのエッセンス",
+    "kr": "상급 가속의 에센스",
+    "tw": "高階急速精華",
+    "category": "essences"
+  },
+  "Greater Essence of Ice": {
+    "en": "Greater Essence of Ice",
+    "jp": "上級氷のエッセンス",
+    "kr": "상급 냉기의 에센스",
+    "tw": "高階寒冰精華",
+    "category": "essences"
+  },
+  "Greater Essence of Insulation": {
+    "en": "Greater Essence of Insulation",
+    "jp": "上級絶縁のエッセンス",
+    "kr": "상급 절연의 에센스",
+    "tw": "高階絕緣精華",
+    "category": "essences"
+  },
+  "Greater Essence of Ruin": {
+    "en": "Greater Essence of Ruin",
+    "jp": "上級破滅のエッセンス",
+    "kr": "상급 파멸의 에센스",
+    "tw": "高階毀滅精華",
+    "category": "essences"
+  },
+  "Greater Essence of Seeking": {
+    "en": "Greater Essence of Seeking",
+    "jp": "上級探求のエッセンス",
+    "kr": "상급 탐구의 에센스",
+    "tw": "高階追尋精華",
+    "category": "essences"
+  },
+  "Greater Essence of Sorcery": {
+    "en": "Greater Essence of Sorcery",
+    "jp": "上級魔術のエッセンス",
+    "kr": "상급 마술의 에센스",
+    "tw": "高階巫術精華",
+    "category": "essences"
+  },
+  "Greater Essence of Thawing": {
+    "en": "Greater Essence of Thawing",
+    "jp": "上級解凍のエッセンス",
+    "kr": "상급 해동의 에센스",
+    "tw": "高階融解精華",
+    "category": "essences"
+  },
+  "Greater Essence of the Body": {
+    "en": "Greater Essence of the Body",
+    "jp": "上級肉体のエッセンス",
+    "kr": "상급 육체의 에센스",
+    "tw": "高階肉體精華",
+    "category": "essences"
+  },
+  "Greater Essence of the Infinite": {
+    "en": "Greater Essence of the Infinite",
+    "jp": "上級無限のエッセンス",
+    "kr": "상급 무한의 에센스",
+    "tw": "高階無盡精華",
+    "category": "essences"
+  },
+  "Greater Essence of the Mind": {
+    "en": "Greater Essence of the Mind",
+    "jp": "上級精神のエッセンス",
+    "kr": "상급 정신의 에센스",
+    "tw": "高階心靈精華",
+    "category": "essences"
+  },
+  "Greater Exalted Orb": {
+    "en": "Greater Exalted Orb",
+    "jp": "上級高貴なオーブ",
+    "kr": "상급 엑잘티드 오브",
+    "tw": "高階崇高石",
+    "category": "currency"
+  },
+  "Greater Regal Orb": {
+    "en": "Greater Regal Orb",
+    "jp": "上級王者のオーブ",
+    "kr": "상급 제왕의 오브",
+    "tw": "高階富豪石",
+    "category": "currency"
+  },
+  "Heavy Belt": {
+    "en": "Heavy Belt",
+    "jp": "ヘビーベルト",
+    "kr": "무거운 허리띠",
+    "tw": "重革腰帶",
+    "category": "bases"
+  },
+  "Inscribed Ultimatum": {
+    "en": "Inscribed Ultimatum",
+    "jp": "刻まれた最後通牒",
+    "kr": "새겨진 결전",
+    "tw": "銘刻最後通牒",
+    "category": "other"
+  },
+  "Jade Amulet": {
+    "en": "Jade Amulet",
+    "jp": "ジェイドアミュレット",
+    "kr": "비취 목걸이",
+    "tw": "翠玉項鍊",
+    "category": "bases"
+  },
+  "Kamasan Tiara": {
+    "en": "Kamasan Tiara",
+    "jp": "カマサンのティアラ",
+    "kr": "카마사 티아라",
+    "tw": "卡瑪薩頭冠",
+    "category": "bases"
+  },
+  "Lapis Amulet": {
+    "en": "Lapis Amulet",
+    "jp": "ラピスアミュレット",
+    "kr": "청금석 목걸이",
+    "tw": "海玉項鍊",
+    "category": "bases"
+  },
+  "Neural Catalyst": {
+    "en": "Neural Catalyst",
+    "jp": "神経のカタリスト",
+    "kr": "신경의 기폭제",
+    "tw": "神經催化劑",
+    "category": "essences"
+  },
+  "Omen of Bartering": {
+    "en": "Omen of Bartering",
+    "jp": "取引のお告げ",
+    "kr": "물물교환의 징조",
+    "tw": "交易之預兆",
+    "category": "omens"
+  },
+  "Omen of Refreshment": {
+    "en": "Omen of Refreshment",
+    "jp": "回復のお告げ",
+    "kr": "원기 회복의 징조",
+    "tw": "重振之預兆",
+    "category": "omens"
+  },
+  "Omen of Resurgence": {
+    "en": "Omen of Resurgence",
+    "jp": "復活のお告げ",
+    "kr": "재기의 징조",
+    "tw": "復甦之預兆",
+    "category": "omens"
+  },
+  "Omen Sceptre": {
+    "en": "Omen Sceptre",
+    "jp": "オーメンセプター",
+    "kr": "징조의 셉터",
+    "tw": "預兆權杖",
+    "category": "bases"
+  },
+  "Orb of Augmentation": {
+    "en": "Orb of Augmentation",
+    "jp": "増強のオーブ",
+    "kr": "확장의 오브",
+    "tw": "增幅石",
+    "category": "currency"
+  },
+  "Penetrating Quiver": {
+    "en": "Penetrating Quiver",
+    "jp": "ペネトレーティング矢筒",
+    "kr": "관통 화살통",
+    "tw": "穿透箭袋",
+    "category": "bases"
+  },
+  "Potent Liquid Melancholy": {
+    "en": "Potent Liquid Melancholy",
+    "jp": "蒸留された憂鬱",
+    "kr": "정제된 우울",
+    "tw": "精煉憂鬱",
+    "category": "essences"
+  },
+  "Primed Quiver": {
+    "en": "Primed Quiver",
+    "jp": "プライムド矢筒",
+    "kr": "장전된 화살통",
+    "tw": "蓄勢箭袋",
+    "category": "bases"
+  },
+  "Prismatic Ring": {
+    "en": "Prismatic Ring",
+    "jp": "プリズマティックリング",
+    "kr": "프리즘 반지",
+    "tw": "三相戒指",
+    "category": "bases"
+  },
+  "Rattling Sceptre": {
+    "en": "Rattling Sceptre",
+    "jp": "ラトリングセプター",
+    "kr": "딸랑이는 셉터",
+    "tw": "響骨權杖",
+    "category": "bases"
+  },
+  "Regal Shard": {
+    "en": "Regal Shard",
+    "jp": "王者の欠片",
+    "kr": "제왕의 파편",
+    "tw": "富豪石碎片",
+    "category": "currency"
+  },
+  "Ruby Ring": {
+    "en": "Ruby Ring",
+    "jp": "ルビーの指輪",
+    "kr": "루비 반지",
+    "tw": "紅玉戒指",
+    "category": "bases"
+  },
+  "Sapphire Ring": {
+    "en": "Sapphire Ring",
+    "jp": "サファイアの指輪",
+    "kr": "사파이어 반지",
+    "tw": "藍玉戒指",
+    "category": "bases"
+  },
+  "Siphoning Wand": {
+    "en": "Siphoning Wand",
+    "jp": "サイフォニングワンド",
+    "kr": "착취의 마법봉",
+    "tw": "虹吸法杖",
+    "category": "bases"
+  },
+  "Solar Amulet": {
+    "en": "Solar Amulet",
+    "jp": "ソーラーアミュレット",
+    "kr": "태양 목걸이",
+    "tw": "烈陽項鍊",
+    "category": "bases"
+  },
+  "Stellar Amulet": {
+    "en": "Stellar Amulet",
+    "jp": "ステラアミュレット",
+    "kr": "스텔라 목걸이",
+    "tw": "星辰項鍊",
+    "category": "bases"
+  },
+  "Stoic Sceptre": {
+    "en": "Stoic Sceptre",
+    "jp": "ストイックセプター",
+    "kr": "스토익 셉터",
+    "tw": "斯多葛權杖",
+    "category": "bases"
+  },
+  "Tonal Focus": {
+    "en": "Tonal Focus",
+    "jp": "トーナルフォーカス",
+    "kr": "음조 집중구",
+    "tw": "音調法器",
+    "category": "uniques"
+  },
+  "Topaz Ring": {
+    "en": "Topaz Ring",
+    "jp": "トパーズの指輪",
+    "kr": "토파즈 반지",
+    "tw": "黃玉戒指",
+    "category": "bases"
+  },
+  "Utility Belt": {
+    "en": "Utility Belt",
+    "jp": "ユーティリティベルト",
+    "kr": "다용도 허리띠",
+    "tw": "實用腰帶",
+    "category": "bases"
+  },
+  "Uul-Netol's Catalyst": {
+    "en": "Uul-Netol's Catalyst",
+    "jp": "ウルネトルのカタリスト",
+    "kr": "울네톨의 기폭제",
+    "tw": "烏爾尼多催化劑",
+    "category": "essences"
+  },
+  "Vaal Orb": {
+    "en": "Vaal Orb",
+    "jp": "ヴァールオーブ",
+    "kr": "바알 오브",
+    "tw": "瓦爾寶珠",
+    "category": "currency"
+  },
+  "Vile Robe": {
+    "en": "Vile Robe",
+    "jp": "ヴァイルローブ",
+    "kr": "사악한 로브",
+    "tw": "邪惡長袍",
+    "category": "bases"
+  },
+  "Warmonger Bow": {
+    "en": "Warmonger Bow",
+    "jp": "ウォーモンガーボウ",
+    "kr": "전쟁광 활",
+    "tw": "好戰者之弓",
+    "category": "bases"
+  },
+  "Arcanist's Etcher": {
+    "en": "Arcanist's Etcher",
+    "jp": "神秘家のエッチング",
+    "kr": "비전술사의 식각기",
+    "tw": "奧術師的蝕刻器",
+    "category": "currency"
+  },
+  "Armourer's Scrap": {
+    "en": "Armourer's Scrap",
+    "jp": "防具職人のスクラップ",
+    "kr": "방어구 장인의 고철",
+    "tw": "護甲片",
+    "category": "currency"
+  },
+  "Artificer's Orb": {
+    "en": "Artificer's Orb",
+    "jp": "工匠のオーブ",
+    "kr": "장인의 오브",
+    "tw": "工匠石",
+    "category": "currency"
+  },
+  "Blacksmith's Whetstone": {
+    "en": "Blacksmith's Whetstone",
+    "jp": "鍛冶屋の砥石",
+    "kr": "대장장이의 숫돌",
+    "tw": "磨刀石",
+    "category": "currency"
+  },
+  "Chance Shard": {
+    "en": "Chance Shard",
+    "jp": "チャンスの欠片",
+    "kr": "기회의 파편",
+    "tw": "機會石碎片",
+    "category": "currency"
+  },
+  "Glassblower's Bauble": {
+    "en": "Glassblower's Bauble",
+    "jp": "ガラス職人のバブル",
+    "kr": "유리직공의 방울",
+    "tw": "玻璃彈珠",
+    "category": "currency"
+  },
+  "Greater Adept Rune": {
+    "en": "Greater Adept Rune",
+    "jp": "上級熟練のルーン",
+    "kr": "상급 숙련의 룬",
+    "tw": "高階精通符文",
+    "category": "runes"
+  },
+  "Greater Desert Rune": {
+    "en": "Greater Desert Rune",
+    "jp": "上級砂漠のルーン",
+    "kr": "상급 사막의 룬",
+    "tw": "高階沙漠符文",
+    "category": "runes"
+  },
+  "Greater Glacial Rune": {
+    "en": "Greater Glacial Rune",
+    "jp": "上級氷河のルーン",
+    "kr": "상급 빙하의 룬",
+    "tw": "高階冰川符文",
+    "category": "runes"
+  },
+  "Greater Iron Rune": {
+    "en": "Greater Iron Rune",
+    "jp": "上級鉄のルーン",
+    "kr": "상급 철의 룬",
+    "tw": "高階鋼鐵符文",
+    "category": "runes"
+  },
+  "Greater Orb of Augmentation": {
+    "en": "Greater Orb of Augmentation",
+    "jp": "上級増強のオーブ",
+    "kr": "상급 확장의 오브",
+    "tw": "高階增幅石",
+    "category": "currency"
+  },
+  "Greater Orb of Transmutation": {
+    "en": "Greater Orb of Transmutation",
+    "jp": "上級変成のオーブ",
+    "kr": "상급 변화의 오브",
+    "tw": "高階蛻變石",
+    "category": "currency"
+  },
+  "Greater Resolve Rune": {
+    "en": "Greater Resolve Rune",
+    "jp": "上級決意のルーン",
+    "kr": "상급 결의의 룬",
+    "tw": "高階決心符文",
+    "category": "runes"
+  },
+  "Greater Robust Rune": {
+    "en": "Greater Robust Rune",
+    "jp": "上級頑健のルーン",
+    "kr": "상급 강건의 룬",
+    "tw": "高階強健符文",
+    "category": "runes"
+  },
+  "Greater Storm Rune": {
+    "en": "Greater Storm Rune",
+    "jp": "上級嵐のルーン",
+    "kr": "상급 폭풍의 룬",
+    "tw": "高階風暴符文",
+    "category": "runes"
+  },
+  "Lesser Essence of Abrasion": {
+    "en": "Lesser Essence of Abrasion",
+    "jp": "下級摩耗のエッセンス",
+    "kr": "하급 마모의 에센스",
+    "tw": "低階磨損精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Alacrity": {
+    "en": "Lesser Essence of Alacrity",
+    "jp": "下級敏捷のエッセンス",
+    "kr": "하급 민첩의 에센스",
+    "tw": "低階迅捷精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Battle": {
+    "en": "Lesser Essence of Battle",
+    "jp": "下級戦闘のエッセンス",
+    "kr": "하급 전투의 에센스",
+    "tw": "低階戰鬥精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Command": {
+    "en": "Lesser Essence of Command",
+    "jp": "下級指揮のエッセンス",
+    "kr": "하급 지휘의 에센스",
+    "tw": "低階號令精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Electricity": {
+    "en": "Lesser Essence of Electricity",
+    "jp": "下級電撃のエッセンス",
+    "kr": "하급 번개의 에센스",
+    "tw": "低階雷電精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Enhancement": {
+    "en": "Lesser Essence of Enhancement",
+    "jp": "下級強化のエッセンス",
+    "kr": "하급 강화의 에센스",
+    "tw": "低階強化精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Flames": {
+    "en": "Lesser Essence of Flames",
+    "jp": "下級炎のエッセンス",
+    "kr": "하급 화염의 에센스",
+    "tw": "低階烈焰精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Grounding": {
+    "en": "Lesser Essence of Grounding",
+    "jp": "下級接地のエッセンス",
+    "kr": "하급 접지의 에센스",
+    "tw": "低階接地精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Haste": {
+    "en": "Lesser Essence of Haste",
+    "jp": "下級ヘイストのエッセンス",
+    "kr": "하급 가속의 에센스",
+    "tw": "低階急速精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Ice": {
+    "en": "Lesser Essence of Ice",
+    "jp": "下級氷のエッセンス",
+    "kr": "하급 냉기의 에센스",
+    "tw": "低階寒冰精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Insulation": {
+    "en": "Lesser Essence of Insulation",
+    "jp": "下級絶縁のエッセンス",
+    "kr": "하급 절연의 에센스",
+    "tw": "低階絕緣精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Opulence": {
+    "en": "Lesser Essence of Opulence",
+    "jp": "下級富裕のエッセンス",
+    "kr": "하급 풍요의 에센스",
+    "tw": "低階富足精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Ruin": {
+    "en": "Lesser Essence of Ruin",
+    "jp": "下級破滅のエッセンス",
+    "kr": "하급 파멸의 에센스",
+    "tw": "低階毀滅精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Seeking": {
+    "en": "Lesser Essence of Seeking",
+    "jp": "下級探求のエッセンス",
+    "kr": "하급 탐구의 에센스",
+    "tw": "低階追尋精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Sorcery": {
+    "en": "Lesser Essence of Sorcery",
+    "jp": "下級魔術のエッセンス",
+    "kr": "하급 마술의 에센스",
+    "tw": "低階巫術精華",
+    "category": "essences"
+  },
+  "Lesser Essence of Thawing": {
+    "en": "Lesser Essence of Thawing",
+    "jp": "下級解凍のエッセンス",
+    "kr": "하급 해동의 에센스",
+    "tw": "低階融解精華",
+    "category": "essences"
+  },
+  "Lesser Essence of the Body": {
+    "en": "Lesser Essence of the Body",
+    "jp": "下級肉体のエッセンス",
+    "kr": "하급 육체의 에센스",
+    "tw": "低階肉體精華",
+    "category": "essences"
+  },
+  "Lesser Essence of the Infinite": {
+    "en": "Lesser Essence of the Infinite",
+    "jp": "下級無限のエッセンス",
+    "kr": "하급 무한의 에센스",
+    "tw": "低階無盡精華",
+    "category": "essences"
+  },
+  "Lesser Essence of the Mind": {
+    "en": "Lesser Essence of the Mind",
+    "jp": "下級精神のエッセンス",
+    "kr": "하급 정신의 에센스",
+    "tw": "低階心靈精華",
+    "category": "essences"
+  },
+  "Lesser Jeweller's Orb": {
+    "en": "Lesser Jeweller's Orb",
+    "jp": "下級宝飾職人のオーブ",
+    "kr": "하급 쥬얼러 오브",
+    "tw": "低階工匠珠寶石",
+    "category": "currency"
+  },
+  "Orb of Alchemy": {
+    "en": "Orb of Alchemy",
+    "jp": "錬金術のオーブ",
+    "kr": "연금술의 오브",
+    "tw": "點金石",
+    "category": "currency"
+  },
+  "Regal Orb": {
+    "en": "Regal Orb",
+    "jp": "王者のオーブ",
+    "kr": "제왕의 오브",
+    "tw": "富豪石",
+    "category": "currency"
+  },
+  "Adept Rune": {
+    "en": "Adept Rune",
+    "jp": "熟練のルーン",
+    "kr": "숙련의 룬",
+    "tw": "精通符文",
+    "category": "runes"
+  },
+  "Body Rune": {
+    "en": "Body Rune",
+    "jp": "肉体のルーン",
+    "kr": "육체의 룬",
+    "tw": "肉體符文",
+    "category": "runes"
+  },
+  "Desert Rune": {
+    "en": "Desert Rune",
+    "jp": "砂漠のルーン",
+    "kr": "사막의 룬",
+    "tw": "沙漠符文",
+    "category": "runes"
+  },
+  "Glacial Rune": {
+    "en": "Glacial Rune",
+    "jp": "氷河のルーン",
+    "kr": "빙하의 룬",
+    "tw": "冰川符文",
+    "category": "runes"
+  },
+  "Greater Body Rune": {
+    "en": "Greater Body Rune",
+    "jp": "上級肉体のルーン",
+    "kr": "상급 육체의 룬",
+    "tw": "高階肉體符文",
+    "category": "runes"
+  },
+  "Greater Inspiration Rune": {
+    "en": "Greater Inspiration Rune",
+    "jp": "上級霊感のルーン",
+    "kr": "상급 영감의 룬",
+    "tw": "高階靈感符文",
+    "category": "runes"
+  },
+  "Greater Mind Rune": {
+    "en": "Greater Mind Rune",
+    "jp": "上級精神のルーン",
+    "kr": "상급 정신의 룬",
+    "tw": "高階心靈符文",
+    "category": "runes"
+  },
+  "Greater Rebirth Rune": {
+    "en": "Greater Rebirth Rune",
+    "jp": "上級再生のルーン",
+    "kr": "상급 부활의 룬",
+    "tw": "高階重生符文",
+    "category": "runes"
+  },
+  "Greater Stone Rune": {
+    "en": "Greater Stone Rune",
+    "jp": "上級石のルーン",
+    "kr": "상급 돌의 룬",
+    "tw": "高階堅石符文",
+    "category": "runes"
+  },
+  "Inspiration Rune": {
+    "en": "Inspiration Rune",
+    "jp": "霊感のルーン",
+    "kr": "영감의 룬",
+    "tw": "靈感符文",
+    "category": "runes"
+  },
+  "Iron Rune": {
+    "en": "Iron Rune",
+    "jp": "鉄のルーン",
+    "kr": "철의 룬",
+    "tw": "鋼鐵符文",
+    "category": "runes"
+  },
+  "Lesser Adept Rune": {
+    "en": "Lesser Adept Rune",
+    "jp": "下級熟練のルーン",
+    "kr": "하급 숙련의 룬",
+    "tw": "低階精通符文",
+    "category": "runes"
+  },
+  "Lesser Body Rune": {
+    "en": "Lesser Body Rune",
+    "jp": "下級肉体のルーン",
+    "kr": "하급 육체의 룬",
+    "tw": "低階肉體符文",
+    "category": "runes"
+  },
+  "Lesser Desert Rune": {
+    "en": "Lesser Desert Rune",
+    "jp": "下級砂漠のルーン",
+    "kr": "하급 사막의 룬",
+    "tw": "低階沙漠符文",
+    "category": "runes"
+  },
+  "Lesser Glacial Rune": {
+    "en": "Lesser Glacial Rune",
+    "jp": "下級氷河のルーン",
+    "kr": "하급 빙하의 룬",
+    "tw": "低階冰川符文",
+    "category": "runes"
+  },
+  "Lesser Inspiration Rune": {
+    "en": "Lesser Inspiration Rune",
+    "jp": "下級霊感のルーン",
+    "kr": "하급 영감의 룬",
+    "tw": "低階靈感符文",
+    "category": "runes"
+  },
+  "Lesser Iron Rune": {
+    "en": "Lesser Iron Rune",
+    "jp": "下級鉄のルーン",
+    "kr": "하급 철의 룬",
+    "tw": "低階鋼鐵符文",
+    "category": "runes"
+  },
+  "Lesser Mind Rune": {
+    "en": "Lesser Mind Rune",
+    "jp": "下級精神のルーン",
+    "kr": "하급 정신의 룬",
+    "tw": "低階心靈符文",
+    "category": "runes"
+  },
+  "Lesser Rebirth Rune": {
+    "en": "Lesser Rebirth Rune",
+    "jp": "下級再生のルーン",
+    "kr": "하급 부활의 룬",
+    "tw": "低階重生符文",
+    "category": "runes"
+  },
+  "Lesser Resolve Rune": {
+    "en": "Lesser Resolve Rune",
+    "jp": "下級決意のルーン",
+    "kr": "하급 결의의 룬",
+    "tw": "低階決心符文",
+    "category": "runes"
+  },
+  "Lesser Robust Rune": {
+    "en": "Lesser Robust Rune",
+    "jp": "下級頑健のルーン",
+    "kr": "하급 강건의 룬",
+    "tw": "低階強健符文",
+    "category": "runes"
+  },
+  "Lesser Stone Rune": {
+    "en": "Lesser Stone Rune",
+    "jp": "下級石のルーン",
+    "kr": "하급 돌의 룬",
+    "tw": "低階堅石符文",
+    "category": "runes"
+  },
+  "Lesser Storm Rune": {
+    "en": "Lesser Storm Rune",
+    "jp": "下級嵐のルーン",
+    "kr": "하급 폭풍의 룬",
+    "tw": "低階風暴符文",
+    "category": "runes"
+  },
+  "Mind Rune": {
+    "en": "Mind Rune",
+    "jp": "精神のルーン",
+    "kr": "정신의 룬",
+    "tw": "心靈符文",
+    "category": "runes"
+  },
+  "Orb of Transmutation": {
+    "en": "Orb of Transmutation",
+    "jp": "変成のオーブ",
+    "kr": "변화의 오브",
+    "tw": "蛻變石",
+    "category": "currency"
+  },
+  "Rebirth Rune": {
+    "en": "Rebirth Rune",
+    "jp": "再生のルーン",
+    "kr": "부활의 룬",
+    "tw": "重生符文",
+    "category": "runes"
+  },
+  "Resolve Rune": {
+    "en": "Resolve Rune",
+    "jp": "決意のルーン",
+    "kr": "결의의 룬",
+    "tw": "決心符文",
+    "category": "runes"
+  },
+  "Robust Rune": {
+    "en": "Robust Rune",
+    "jp": "頑健のルーン",
+    "kr": "강건의 룬",
+    "tw": "強健符文",
+    "category": "runes"
+  },
+  "Scroll of Wisdom": {
+    "en": "Scroll of Wisdom",
+    "jp": "知恵の巻物",
+    "kr": "지혜의 두루마리",
+    "tw": "知識卷軸",
+    "category": "currency"
+  },
+  "Stone Rune": {
+    "en": "Stone Rune",
+    "jp": "石のルーン",
+    "kr": "돌의 룬",
+    "tw": "堅石符文",
+    "category": "runes"
+  },
+  "Storm Rune": {
+    "en": "Storm Rune",
+    "jp": "嵐のルーン",
+    "kr": "폭풍의 룬",
+    "tw": "風暴符文",
+    "category": "runes"
+  },
+  "Transmutation Shard": {
+    "en": "Transmutation Shard",
+    "jp": "変成の欠片",
+    "kr": "변화의 파편",
+    "tw": "蛻變石碎片",
+    "category": "currency"
+  },
+  "Expedition Logbook": {
+    "en": "Expedition Logbook",
+    "jp": "エクスペディションログブック",
+    "kr": "탐험 일지",
+    "tw": "探險日誌",
+    "category": "currency"
+  },
+  "Ingenuity": {
+    "en": "Ingenuity",
+    "jp": "インジェニュイティ",
+    "kr": "독창성",
+    "tw": "獨創",
+    "category": "currency"
+  },
+  "Headhunter": {
+    "en": "Headhunter",
+    "jp": "ヘッドハンター",
+    "kr": "헤드헌터",
+    "tw": "獵首",
+    "category": "currency"
+  },
+  "Sanctuary Sword": {
+    "en": "Sanctuary Sword",
+    "jp": "サンクチュアリソード",
+    "kr": "성역의 검",
+    "tw": "聖殿長劍",
+    "category": "currency"
+  }
+}

@@ -1,0 +1,13 @@
+---
+import CategoryPageView from '../../views/CategoryPageView.astro';
+import { CATEGORIES, type CategorySlug } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({
+    params: { category },
+  }));
+}
+
+const { category } = Astro.params as { category: CategorySlug };
+---
+<CategoryPageView locale="en" category={category} />
