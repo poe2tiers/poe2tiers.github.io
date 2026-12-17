@@ -1,11 +1,144 @@
 {
-  "version": "1.0.0a",
+  "version": "1.0.1a",
   "comparedFromVersion": "1.0.0a",
-  "syncedAt": "2026-12-16T04:33:13.943Z",
-  "upgrades": [],
-  "downgrades": [],
-  "newlyAdded": [],
+  "syncedAt": "2026-12-17T04:32:36.767Z",
+  "upgrades": [
+    {
+      "baseType": "Antidote Charm",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Dousing Charm",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ruby Charm",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Staunching Charm",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    }
+  ],
+  "downgrades": [
+    {
+      "baseType": "Alchemy Shard",
+      "category": "currency",
+      "fromTier": "C",
+      "toTier": "E"
+    },
+    {
+      "baseType": "Artificer's Shard",
+      "category": "currency",
+      "fromTier": "C",
+      "toTier": "E"
+    },
+    {
+      "baseType": "Regal Shard",
+      "category": "currency",
+      "fromTier": "C",
+      "toTier": "E"
+    }
+  ],
+  "newlyAdded": [
+    {
+      "baseType": "Plated Vestments",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Commander Sword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Dread Longsword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Lead Trap",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Mail Breaker",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Medallion Trap",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Parrying Dagger",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Phantom Kris",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Regalia Longsword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Runic Shortsword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Sanguar Oil",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Sanguar Resin",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Sanguar Thread",
+      "category": "other",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Simple Dagger",
+      "category": "bases",
+      "toTier": "C"
+    }
+  ],
   "releaseNotes": [
+    {
+      "version": "1.0.1",
+      "title": "Renamed currencies and added migration",
+      "notes": [
+        "Renamed the crimson to sanguard currencies",
+        "Also all previous changes"
+      ]
+    },
+    {
+      "version": "1.0.0c",
+      "title": "A ton of finetuning",
+      "notes": [
+        "Better tiering for 1h-swords, 2h-swords, daggers and traps",
+        "Integration of all the new uniques as they got discovered",
+        "A lot of smaller changes, such as itemlevel adjustments, minor strictness changes",
+        "Augmentation orbs are less strict due to limited endgame supply"
+      ]
+    },
     {
       "version": "1.0.0",
       "title": "Official Release Filters",
@@ -30,28 +163,6 @@
         "Minor style improvements",
         "Established better systems to prevent tierlist duplications",
         "Architecture changes (most of these should not be noticeable to the user yet)"
-      ]
-    },
-    {
-      "version": "0.10.4",
-      "title": "Event Support",
-      "notes": [
-        "Added PoE2 event support",
-        "Added new PoE2 soul cores",
-        "Added the bloom",
-        "Added the new expedition tablet",
-        "The economy is based on the stable PoE2 filter, but will adjust once economy data is available (on FilterBlade, the follow-filters follow the main PoE2 league)",
-        "Several improvements to the tiering algorithm",
-        "Finally added proper PoE2 datamining, so that all of the FilterBlade descriptions, implicits are now correct (some minor improvements still needed, like for the new breach bases)"
-      ]
-    },
-    {
-      "version": "0.10.3",
-      "title": "New Currencies, Eco Craft improvements",
-      "notes": [
-        "Added the new Liquid Verisium and the new Sacrifice Orbs. Eco-Tiering will be added/enabled once available",
-        "Added a economy-based automated crafting base tiering for level 81 bases. Previously there was tiering for 79 and 82 and it was super well received, but it created its own little gap/niche.",
-        "Removed the now stale artefact tier"
       ]
     }
   ]
