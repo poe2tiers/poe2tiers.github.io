@@ -1,11 +1,21 @@
 {
   "version": "1.0.1a",
   "comparedFromVersion": "1.0.1a",
-  "syncedAt": "2026-12-18T04:35:14.596Z",
+  "syncedAt": "2026-12-19T04:28:05.899Z",
   "upgrades": [],
   "downgrades": [],
   "newlyAdded": [],
   "releaseNotes": [
+    {
+      "version": "1.0.2",
+      "title": "More tiering",
+      "notes": [
+        "Added tiering for the new Conquerors of Wraeclast currencies",
+        "Added tiering for some uniques and expedition currencies that were not eco-tiered yet",
+        "Finetuned the tiering of bases",
+        "Some minor changes"
+      ]
+    },
     {
       "version": "1.0.1",
       "title": "Renamed currencies and added migration",
@@ -39,15 +49,6 @@
         "Minor finetuning to spirit and support gems",
         "Dedicated hide rules on filterblade now hide up to tier 4 instead 3 by default",
         "Simplified Djinn Barya rules and ultimatum rules (only 1 itemlevel per rule at most)"
-      ]
-    },
-    {
-      "version": "0.10.4a",
-      "title": "Clean up and preparations",
-      "notes": [
-        "Minor style improvements",
-        "Established better systems to prevent tierlist duplications",
-        "Architecture changes (most of these should not be noticeable to the user yet)"
       ]
     }
   ]
