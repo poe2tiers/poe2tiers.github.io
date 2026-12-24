@@ -1,11 +1,1380 @@
 {
-  "version": "1.0.1a",
+  "version": "1.0.3",
   "comparedFromVersion": "1.0.1a",
-  "syncedAt": "2026-12-23T04:40:16.706Z",
-  "upgrades": [],
-  "downgrades": [],
-  "newlyAdded": [],
+  "syncedAt": "2026-12-24T04:41:22.654Z",
+  "upgrades": [
+    {
+      "baseType": "Altered Collarbone",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Amanamu's Gaze",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "An Audience with the King",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Architect's Orb",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Auric Gold",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Breachlord Sac",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Carved Tenacity",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Concentrated Liquid Suffering",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Core Destabiliser",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Crystallised Corruption",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Doedre's Undoing",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Emergent Protection",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Emergent Vigour",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Esh's Prowess",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Eternal Gold",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Fracturing Orb",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Greater Rune of Alacrity",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Greater Rune of Leadership",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Greatwolf's Bane",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Hyrri's Draw",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Idol of Sirrius",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Malediction",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Quaking",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Radiance",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Kamasa's Orb of Sacrifice",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Khatal's Rejuvenation",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Kulemak's Invitation",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Lundara's Gale",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Mark of Silas",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Medved's Felling",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Mórrigan's Insight",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Omen of Abyssal Echoes",
+      "category": "omens",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Orb of Annulment",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Orb of Extraction",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Origin Cradle",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Origin Spark",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Potent Liquid Ferocity",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Raven's Reflection",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sanguine Iron",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sevira's Devotion",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Silas' Hunger",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Simulacrum",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Soul Core of Azcapa",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Soul Core of Jiquani",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sovereign Iron",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Tzamoto's Soul Core of Ferocity",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Ulaman's Gaze",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Undying Hide",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Vaal Blacksmith's Infuser",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Vaal Catalysing Infuser",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Zerphi's Infamy",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Ancient Concentrated Liquid Fear",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ancient Concentrated Liquid Isolation",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ancient Concentrated Liquid Suffering",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ancient Liquid Despair",
+      "category": "essences",
+      "fromTier": "D",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ancient Potent Liquid Ferocity",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Betrayal of Aldur",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Blazing Flux",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Chilling Flux",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Craiceann's Rune of Warding",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Dominus' Grasp",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Esh's Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Essence of Abrasion",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Essence of Opulence",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Estazunti's Soul Core of Convalescence",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Greater Essence of Opulence",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Greater Rune of Nobility",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Hawk Idol",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of Egrin",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of Greust",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of Maxarius",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of Ralakesh",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of the Sycophant",
+      "category": "other",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Idol of Thruldana",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Incurable Hide",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Irradiated Tablet",
+      "category": "uniques",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Kalisa's Crescendo",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Kaom's Madness",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Leather Vest",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Liquid Despair",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Liquid Disgust",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Medved's Saga",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Amelioration",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Catalysing Exaltation",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Dextral Necromancy",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Secret Compartments",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Sinistral Exaltation",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of Sinistral Necromancy",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of the Blessed",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Omen of the Hunt",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Orb of Chance",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Perfect Essence of Battle",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Perfect Orb of Augmentation",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Perfect Orb of Transmutation",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Potent Liquid Melancholy",
+      "category": "essences",
+      "fromTier": "C",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Raw Bloodstone",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Reaver Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Refined Carapace Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Refined Chayula's Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Refined Esh's Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "A"
+    }
+  ],
+  "downgrades": [
+    {
+      "baseType": "Atziri's Soul Core of Devotion",
+      "category": "runes",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Cadigan's Epiphany",
+      "category": "other",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Hedgewitch Assandra's Rune of Wisdom",
+      "category": "runes",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Kolr's Hunt",
+      "category": "other",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Olroth's Crest of the Sun",
+      "category": "currency",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Perfect Stone Rune",
+      "category": "runes",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Refined Reaver Catalyst",
+      "category": "essences",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Refined Sibilant Catalyst",
+      "category": "essences",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Serle's Triumph",
+      "category": "other",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Thaumaturgic Flux (Level 20)",
+      "category": "currency",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "The Runebinder's Alloy",
+      "category": "runes",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "The Runefather's Alloy",
+      "category": "runes",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Transcendent Alloy",
+      "category": "currency",
+      "fromTier": "S",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Ailith's Chimes",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Bloodvial of Rithva",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Call of the Shadows",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Darktongue's Reproach",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Emergent Instinct",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Eonyr's Thunder",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Hayoxi's Fulmination",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Automation",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Rallying",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Targeting",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Jiquani's Soul Core of Thundering",
+      "category": "runes",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Olroth's Conviction",
+      "category": "other",
+      "fromTier": "S",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Olroth's Hubris",
+      "category": "other",
+      "fromTier": "S",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Omen of Putrefaction",
+      "category": "omens",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Sevira's Malice",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Solerai's Spite",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Veridical Starlit Ore",
+      "category": "currency",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Zarokh's Revolt",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Ancient Rune of Dueling",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ancient Rune of Splinters",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Arakaali's Lust",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Arjun's Medal",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Artillery Bow",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Barricade Tower Shield",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Bhatair's Vengeance",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Boar Idol",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Breath of Aldur",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Cat Idol",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Cirel's Cultivation",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Composite Bow",
+      "category": "bases",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Craiceann's Rune of Recovery",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Crescent Quarterstaff",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Delirium Tablet",
+      "category": "bases",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Doubled Gauntlets",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Emblem Crest Shield",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Essence of Enhancement",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Full Plate",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Gemcutter's Prism",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Grand Regalia",
+      "category": "bases",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Greater Jeweller's Orb",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Greater Ward Rune",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Guatelitzi's Ablation",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Heavy Crown",
+      "category": "bases",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Hermit Garb",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Hooded Mask",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ire of Aldur",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Iron Buckler",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Iron Cuirass",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Kurgal's Leash",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Lady Hestra's Rune of Winter",
+      "category": "runes",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Mail Sabatons",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Mail Vestments",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Maraketh Cuirass",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ngamahu's Fire",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Oisín's Oath",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Omen of Greater Exaltation",
+      "category": "omens",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Owl Idol",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Passion of Aldur",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Pathfinder Coat",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Abrasion",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Electricity",
+      "category": "essences",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Flames",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Ice",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Ruin",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Seeking",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Sorcery",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of Thawing",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of the Infinite",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Perfect Essence of the Mind",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Pointed Maul",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Preserved Jawbone",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Prismatic Alloy",
+      "category": "currency",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Rampart Tower Shield",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ratha's Assault",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Refined Adaptive Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Refined Flesh Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Refined Neural Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Refined Uul-Netol's Catalyst",
+      "category": "essences",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Romira's Requital",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Serpentscale Coat",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Shrouded Vest",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Sombre Gloves",
+      "category": "bases",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Stacked Sabatons",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Stag Idol",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Stoat Idol",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Studded Vest",
+      "category": "uniques",
+      "fromTier": "B",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Tacati's Ire",
+      "category": "other",
+      "fromTier": "B",
+      "toTier": "C"
+    }
+  ],
+  "newlyAdded": [
+    {
+      "baseType": "Bat Idol",
+      "category": "other",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Bloodbound Essence",
+      "category": "essences",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Essence of the Sanguar",
+      "category": "essences",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Bloodletting Dagger",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Greatbow",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Piercing Crossbow",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Sanctuary Sword",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Ancient Rune of Extraction",
+      "category": "runes",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ancient Rune of Mechanism",
+      "category": "runes",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Arced Blade",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Barrier Quarterstaff",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Bastard Sword",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Chieftain Cuirass",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Covetous Blade",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Crone Knife",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Enriched Bloodstone Amulet",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Enriched Crimson Amulet",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Featherweight Boots",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Frayed Shoes",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Glass Shank",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Monument Greaves",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Rotwood Oar",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Scholar's Raiment",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Shortsword",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Sickle Sword",
+      "category": "uniques",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Tethering Bands",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Tribal Bow",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Twilight Longsword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Vampiric Longsword",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Winged Dagger",
+      "category": "bases",
+      "toTier": "C"
+    },
+    {
+      "baseType": "Ancient Rune of Blades",
+      "category": "runes",
+      "toTier": "D"
+    }
+  ],
   "releaseNotes": [
+    {
+      "version": "1.0.3",
+      "title": "New Bases and Stable Update",
+      "notes": [
+        "Updated the tiering to match the current state of the game and economy",
+        "Introduced 5 new PoE2 1.0.1 items",
+        "Significantly improved the basetype tiering based on the meta using some new tooling",
+        "The tiering for chancing bases, economy-based crafting bases is now calculated much more accurately with more sophisticated algorithms",
+        "A lot of small adjustments"
+      ]
+    },
     {
       "version": "1.0.2",
       "title": "More tiering",
@@ -32,23 +1401,6 @@
         "Integration of all the new uniques as they got discovered",
         "A lot of smaller changes, such as itemlevel adjustments, minor strictness changes",
         "Augmentation orbs are less strict due to limited endgame supply"
-      ]
-    },
-    {
-      "version": "1.0.0",
-      "title": "Official Release Filters",
-      "notes": [
-        "Adjusted tiering for the new economy. A LOT of things changed, expect a lot of updates!",
-        "Added swords, traps, daggers and a ton of changes related to the new shields",
-        "Added a Xeno-Tierlist for new league items - items from there will be eventually moved into other tierlists, once we know how to handle them",
-        "Integrated all of the new items into different tierlists all across the filter",
-        "Adjusted the tiering of magic tiered items (more of them shown)",
-        "Added all the new items",
-        "All support gems are highlighted stronger in the endgame. All endgame support gems are shown now below Uber-Plus-Strict.",
-        "All spirit gems are highlighted more. The spirit gem progression still exists for customizing. All spirit gems are shown now below Uber-Plus-Strict.",
-        "Minor finetuning to spirit and support gems",
-        "Dedicated hide rules on filterblade now hide up to tier 4 instead 3 by default",
-        "Simplified Djinn Barya rules and ultimatum rules (only 1 itemlevel per rule at most)"
       ]
     }
   ]
