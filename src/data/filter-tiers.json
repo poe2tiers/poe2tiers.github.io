@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "syncedAt": "2026-12-25T04:42:53.897Z",
+  "version": "1.0.3b",
+  "syncedAt": "2026-12-27T04:38:02.641Z",
   "source": "NeverSinkDev/NeverSink-Filter-for-PoE2",
   "strictnessLevels": [
     {
@@ -32,15 +32,15 @@
       "label": "Uber Plus Strict"
     }
   ],
-  "totalItems": 1472,
+  "totalItems": 1482,
   "categoryCounts": {
     "currency": 121,
     "other": 315,
     "omens": 40,
-    "essences": 159,
+    "essences": 165,
     "runes": 201,
     "bases": 437,
-    "uniques": 199
+    "uniques": 203
   },
   "items": [
     {
@@ -1671,6 +1671,235 @@
         "Incubators",
         "Stackable Currency"
       ],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
+      "baseType": "Ancient Crisis Fragment",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
       "strictness": {
         "0-SOFT": {
           "action": "Show",
@@ -3754,6 +3983,237 @@
       "rawTier": "s",
       "tier": "S",
       "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
+      "baseType": "Bat Idol",
+      "category": "other",
+      "rawType": "sockets->general",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [
+        "Augment"
+      ],
       "strictness": {
         "0-SOFT": {
           "action": "Show",
@@ -8608,6 +9068,235 @@
       "baseType": "Eternal Gold",
       "category": "other",
       "rawType": "xenotiering",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
+      "baseType": "Faded Crisis Fragment",
+      "category": "essences",
+      "rawType": "fragments->generic",
       "rawTier": "s",
       "tier": "S",
       "classes": [],
@@ -21318,6 +22007,693 @@
       }
     },
     {
+      "baseType": "Sevira's First Signet",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
+      "baseType": "Sevira's Second Signet",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
+      "baseType": "Sevira's Third Signet",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
       "baseType": "Silas' Hunger",
       "category": "other",
       "rawType": "gems->lineage",
@@ -25711,6 +27087,235 @@
       }
     },
     {
+      "baseType": "Weathered Crisis Fragment",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "s",
+      "tier": "S",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "S",
+          "rawTier": "s",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "borderColor": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Star"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "borderColor": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "backgroundColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Star"
+      }
+    },
+    {
       "baseType": "Xoph's Pyre",
       "category": "other",
       "rawType": "gems->lineage",
@@ -29415,237 +31020,6 @@
     {
       "baseType": "Atziri's Soul Core of Inoculation",
       "category": "runes",
-      "rawType": "sockets->general",
-      "rawTier": "a",
-      "tier": "A",
-      "classes": [
-        "Augment"
-      ],
-      "strictness": {
-        "0-SOFT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "1-REGULAR": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "2-SEMI-STRICT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "3-STRICT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "4-VERY-STRICT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "5-UBER-STRICT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        },
-        "6-UBER-PLUS-STRICT": {
-          "action": "Show",
-          "tier": "A",
-          "rawTier": "a",
-          "style": {
-            "fontSize": 45,
-            "textColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "borderColor": [
-              255,
-              255,
-              255,
-              255
-            ],
-            "backgroundColor": [
-              245,
-              105,
-              90,
-              255
-            ],
-            "playEffect": "Red",
-            "minimapIcon": "0 Red Circle"
-          }
-        }
-      },
-      "defaultStyle": {
-        "fontSize": 45,
-        "textColor": [
-          255,
-          255,
-          255,
-          255
-        ],
-        "borderColor": [
-          255,
-          255,
-          255,
-          255
-        ],
-        "backgroundColor": [
-          245,
-          105,
-          90,
-          255
-        ],
-        "playEffect": "Red",
-        "minimapIcon": "0 Red Circle"
-      }
-    },
-    {
-      "baseType": "Bat Idol",
-      "category": "other",
       "rawType": "sockets->general",
       "rawTier": "a",
       "tier": "A",
@@ -36793,6 +38167,235 @@
         ],
         "playEffect": "Red",
         "minimapIcon": "0 Red Circle"
+      }
+    },
+    {
+      "baseType": "Expedition Logbook",
+      "category": "essences",
+      "rawType": "fragments->generic",
+      "rawTier": "a",
+      "tier": "A",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Show",
+          "tier": "A",
+          "rawTier": "a",
+          "style": {
+            "fontSize": 45,
+            "textColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "borderColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "backgroundColor": [
+              220,
+              0,
+              255,
+              255
+            ],
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Hexagon"
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 45,
+        "textColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "borderColor": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "backgroundColor": [
+          220,
+          0,
+          255,
+          255
+        ],
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Hexagon"
       }
     },
     {
@@ -77220,6 +78823,235 @@
       }
     },
     {
+      "baseType": "Construct Hammer",
+      "category": "uniques",
+      "rawType": "uniques",
+      "rawTier": "t3",
+      "tier": "B",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Hide",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": null,
+            "minimapIcon": null
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 42,
+        "textColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "borderColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "backgroundColor": [
+          53,
+          13,
+          13,
+          255
+        ],
+        "playEffect": "Brown",
+        "minimapIcon": "1 Brown Star"
+      }
+    },
+    {
       "baseType": "Courtesan Mannan's Rune of Cruelty",
       "category": "runes",
       "rawType": "sockets->general",
@@ -99350,235 +101182,6 @@
       }
     },
     {
-      "baseType": "Sacred Bloom",
-      "category": "essences",
-      "rawType": "fragments->generic",
-      "rawTier": "b",
-      "tier": "B",
-      "classes": [],
-      "strictness": {
-        "0-SOFT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "1-REGULAR": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "2-SEMI-STRICT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "3-STRICT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "4-VERY-STRICT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "5-UBER-STRICT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        },
-        "6-UBER-PLUS-STRICT": {
-          "action": "Show",
-          "tier": "B",
-          "rawTier": "b",
-          "style": {
-            "fontSize": 42,
-            "textColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "borderColor": [
-              0,
-              0,
-              0,
-              255
-            ],
-            "backgroundColor": [
-              220,
-              0,
-              255,
-              255
-            ],
-            "playEffect": "Purple",
-            "minimapIcon": "1 Yellow Hexagon"
-          }
-        }
-      },
-      "defaultStyle": {
-        "fontSize": 42,
-        "textColor": [
-          0,
-          0,
-          0,
-          255
-        ],
-        "borderColor": [
-          0,
-          0,
-          0,
-          255
-        ],
-        "backgroundColor": [
-          220,
-          0,
-          255,
-          255
-        ],
-        "playEffect": "Purple",
-        "minimapIcon": "1 Yellow Hexagon"
-      }
-    },
-    {
       "baseType": "Sacrificial Mantle",
       "category": "uniques",
       "rawType": "uniques",
@@ -103030,6 +104633,464 @@
     },
     {
       "baseType": "Stone Tower Shield",
+      "category": "uniques",
+      "rawType": "uniques",
+      "rawTier": "t3",
+      "tier": "B",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Hide",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": null,
+            "minimapIcon": null
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 42,
+        "textColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "borderColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "backgroundColor": [
+          53,
+          13,
+          13,
+          255
+        ],
+        "playEffect": "Brown",
+        "minimapIcon": "1 Brown Star"
+      }
+    },
+    {
+      "baseType": "Studded Boots",
+      "category": "uniques",
+      "rawType": "uniques",
+      "rawTier": "t3",
+      "tier": "B",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Show",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "1 Brown Star"
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Hide",
+          "tier": "B",
+          "rawTier": "t3",
+          "style": {
+            "fontSize": 42,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "backgroundColor": [
+              53,
+              13,
+              13,
+              255
+            ],
+            "playEffect": null,
+            "minimapIcon": null
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 42,
+        "textColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "borderColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "backgroundColor": [
+          53,
+          13,
+          13,
+          255
+        ],
+        "playEffect": "Brown",
+        "minimapIcon": "1 Brown Star"
+      }
+    },
+    {
+      "baseType": "Sturdy Crossbow",
       "category": "uniques",
       "rawType": "uniques",
       "rawTier": "t3",
@@ -137722,230 +139783,230 @@
     {
       "baseType": "Condemned Talisman",
       "category": "runes",
-      "rawType": "ut->rare",
-      "rawTier": "gear5c",
+      "rawType": "exotic->exceptional",
+      "rawTier": "chancingoverqual",
       "tier": "C",
       "classes": [],
       "strictness": {
         "0-SOFT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "1-REGULAR": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "2-SEMI-STRICT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "3-STRICT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "4-VERY-STRICT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "5-UBER-STRICT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         },
         "6-UBER-PLUS-STRICT": {
           "action": "Show",
           "tier": "C",
-          "rawTier": "gear5c",
+          "rawTier": "chancingoverqual",
           "style": {
-            "fontSize": 40,
+            "fontSize": 45,
             "textColor": [
-              0,
-              240,
-              190,
+              125,
+              255,
+              89,
               255
             ],
             "borderColor": [
-              0,
-              0,
-              0,
-              0
+              125,
+              255,
+              89,
+              255
             ],
             "backgroundColor": [
-              15,
-              15,
-              18,
-              220
+              0,
+              50,
+              0,
+              255
             ],
-            "playEffect": "Blue",
-            "minimapIcon": "1 Blue Diamond"
+            "playEffect": "Red",
+            "minimapIcon": "0 Red Diamond"
           }
         }
       },
       "defaultStyle": {
-        "fontSize": 40,
+        "fontSize": 45,
         "textColor": [
-          0,
-          240,
-          190,
+          125,
+          255,
+          89,
           255
         ],
         "borderColor": [
-          0,
-          0,
-          0,
-          0
+          125,
+          255,
+          89,
+          255
         ],
         "backgroundColor": [
-          15,
-          15,
-          18,
-          220
+          0,
+          50,
+          0,
+          255
         ],
-        "playEffect": "Blue",
-        "minimapIcon": "1 Blue Diamond"
+        "playEffect": "Red",
+        "minimapIcon": "0 Red Diamond"
       }
     },
     {
@@ -208144,6 +210205,235 @@
         ],
         "playEffect": "Orange",
         "minimapIcon": "0 Orange Pentagon"
+      }
+    },
+    {
+      "baseType": "Marching Mace",
+      "category": "uniques",
+      "rawType": "uniques",
+      "rawTier": "hideable",
+      "tier": "C",
+      "classes": [],
+      "strictness": {
+        "0-SOFT": {
+          "action": "Show",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "2 Brown Star"
+          }
+        },
+        "1-REGULAR": {
+          "action": "Show",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "2 Brown Star"
+          }
+        },
+        "2-SEMI-STRICT": {
+          "action": "Show",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "2 Brown Star"
+          }
+        },
+        "3-STRICT": {
+          "action": "Show",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "2 Brown Star"
+          }
+        },
+        "4-VERY-STRICT": {
+          "action": "Show",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": "Brown",
+            "minimapIcon": "2 Brown Star"
+          }
+        },
+        "5-UBER-STRICT": {
+          "action": "Hide",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": null,
+            "minimapIcon": null
+          }
+        },
+        "6-UBER-PLUS-STRICT": {
+          "action": "Hide",
+          "tier": "C",
+          "rawTier": "hideable",
+          "style": {
+            "fontSize": 40,
+            "textColor": [
+              188,
+              96,
+              37,
+              255
+            ],
+            "borderColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "backgroundColor": [
+              15,
+              15,
+              18,
+              220
+            ],
+            "playEffect": null,
+            "minimapIcon": null
+          }
+        }
+      },
+      "defaultStyle": {
+        "fontSize": 40,
+        "textColor": [
+          188,
+          96,
+          37,
+          255
+        ],
+        "borderColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "backgroundColor": [
+          15,
+          15,
+          18,
+          220
+        ],
+        "playEffect": "Brown",
+        "minimapIcon": "2 Brown Star"
       }
     },
     {

@@ -1,11 +1,84 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.3b",
   "comparedFromVersion": "1.0.3",
-  "syncedAt": "2026-12-25T04:42:53.897Z",
-  "upgrades": [],
+  "syncedAt": "2026-12-27T04:38:02.641Z",
+  "upgrades": [
+    {
+      "baseType": "Bat Idol",
+      "category": "other",
+      "fromTier": "A",
+      "toTier": "S"
+    }
+  ],
   "downgrades": [],
-  "newlyAdded": [],
+  "newlyAdded": [
+    {
+      "baseType": "Ancient Crisis Fragment",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Faded Crisis Fragment",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sevira's First Signet",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sevira's Second Signet",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Sevira's Third Signet",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Weathered Crisis Fragment",
+      "category": "essences",
+      "toTier": "S"
+    },
+    {
+      "baseType": "Expedition Logbook",
+      "category": "essences",
+      "toTier": "A"
+    },
+    {
+      "baseType": "Construct Hammer",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Studded Boots",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Sturdy Crossbow",
+      "category": "uniques",
+      "toTier": "B"
+    },
+    {
+      "baseType": "Marching Mace",
+      "category": "uniques",
+      "toTier": "C"
+    }
+  ],
   "releaseNotes": [
+    {
+      "version": "1.0.3a",
+      "title": "New base economy and finetuning",
+      "notes": [
+        "Added the new items added in 1.0.1 to the economy tiering algorithm",
+        "Better integrated logbook, signets and crisis fragments into the tiering",
+        "Fixed the unique Studded Boots visuals",
+        "Finetuning and improvements"
+      ]
+    },
     {
       "version": "1.0.3",
       "title": "New Bases and Stable Update",
@@ -33,16 +106,6 @@
       "notes": [
         "Renamed the crimson to sanguard currencies",
         "Also all previous changes"
-      ]
-    },
-    {
-      "version": "1.0.0c",
-      "title": "A ton of finetuning",
-      "notes": [
-        "Better tiering for 1h-swords, 2h-swords, daggers and traps",
-        "Integration of all the new uniques as they got discovered",
-        "A lot of smaller changes, such as itemlevel adjustments, minor strictness changes",
-        "Augmentation orbs are less strict due to limited endgame supply"
       ]
     }
   ]
