@@ -1,73 +1,10 @@
 {
   "version": "1.0.3b",
-  "comparedFromVersion": "1.0.3",
-  "syncedAt": "2026-12-27T04:38:02.641Z",
-  "upgrades": [
-    {
-      "baseType": "Bat Idol",
-      "category": "other",
-      "fromTier": "A",
-      "toTier": "S"
-    }
-  ],
+  "comparedFromVersion": "1.0.3b",
+  "syncedAt": "2026-12-28T04:55:10.552Z",
+  "upgrades": [],
   "downgrades": [],
-  "newlyAdded": [
-    {
-      "baseType": "Ancient Crisis Fragment",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Faded Crisis Fragment",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Sevira's First Signet",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Sevira's Second Signet",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Sevira's Third Signet",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Weathered Crisis Fragment",
-      "category": "essences",
-      "toTier": "S"
-    },
-    {
-      "baseType": "Expedition Logbook",
-      "category": "essences",
-      "toTier": "A"
-    },
-    {
-      "baseType": "Construct Hammer",
-      "category": "uniques",
-      "toTier": "B"
-    },
-    {
-      "baseType": "Studded Boots",
-      "category": "uniques",
-      "toTier": "B"
-    },
-    {
-      "baseType": "Sturdy Crossbow",
-      "category": "uniques",
-      "toTier": "B"
-    },
-    {
-      "baseType": "Marching Mace",
-      "category": "uniques",
-      "toTier": "C"
-    }
-  ],
+  "newlyAdded": [],
   "releaseNotes": [
     {
       "version": "1.0.3a",
